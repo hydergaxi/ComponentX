@@ -1,0 +1,81 @@
+{
+  "name": "Habit Flame",
+  "category": "Habit",
+  "tap": "increment_habit",
+  "description": "Tap widget to log +1 to your daily streak.",
+  "bg": {
+    "colors": [
+      "#1E0F0A",
+      "#4A1C0D"
+    ],
+    "angle": 315,
+    "radius": 0.16,
+    "stroke": "#55FF7A3D"
+  },
+  "layers": [
+    {
+      "id": "ico",
+      "type": "icon",
+      "iconName": "flame",
+      "x": 0.07,
+      "y": 0.12,
+      "w": 0.13,
+      "h": 0.24,
+      "color": "#FF7A3D"
+    },
+    {
+      "id": "name",
+      "type": "text",
+      "text": "{habit_name}",
+      "x": 0.22,
+      "y": 0.14,
+      "w": 0.7,
+      "h": 0.2,
+      "color": "#FFD1B3",
+      "size": 0.125,
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "streak",
+      "type": "text",
+      "text": "{habit_streak_label}",
+      "x": 0.08,
+      "y": 0.42,
+      "w": 0.5,
+      "h": 0.26,
+      "color": "#FFFFFF",
+      "size": 0.2,
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "goal",
+      "type": "text",
+      "text": "GOAL {habit_goal}",
+      "x": 0.6,
+      "y": 0.46,
+      "w": 0.32,
+      "h": 0.18,
+      "color": "#FF9E6D",
+      "size": 0.09,
+      "font": "mono",
+      "align": "end",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "bar",
+      "type": "progress",
+      "value": "habit_progress",
+      "x": 0.08,
+      "y": 0.76,
+      "w": 0.84,
+      "h": 0.1,
+      "color": "#FF7A3D",
+      "track": "#33FFFFFF"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "name": "Sunrise & Sunset",
+  "category": "Weather",
+  "recommendedSize": "2×2",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#0D1117",
+      "#0D1117"
+    ],
+    "shape": "circle",
+    "stroke": "#334155",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "horizon",
+      "x": 0.02,
+      "y": 0.02,
+      "w": 0.96,
+      "h": 0.96,
+      "color": "#2589D6",
+      "track": "#0D1117",
+      "stroke": "#FBBF24"
+    }
+  ]
+}

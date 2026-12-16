@@ -1,0 +1,76 @@
+{
+  "name": "Battery Cell Card",
+  "category": "Battery",
+  "recommendedSize": "2\u00d72",
+  "tap": "open_battery",
+  "bg": {
+    "colors": [
+      "#F8F9FA",
+      "#ECEFF4"
+    ],
+    "angle": 145,
+    "radius": 0.24,
+    "stroke": "#D5DAE0",
+    "strokeWidth": 1.5,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "cell",
+      "type": "battery_glyph",
+      "value": "battery",
+      "x": 0.12,
+      "y": 0.16,
+      "w": 0.3,
+      "h": 0.68,
+      "color": "#E11D48",
+      "stroke": "#111827",
+      "track": "#E5E7EB"
+    },
+    {
+      "id": "pct",
+      "type": "text",
+      "text": "{battery}",
+      "x": 0.46,
+      "y": 0.24,
+      "w": 0.44,
+      "h": 0.24,
+      "size": 0.18,
+      "color": "#111827",
+      "font": "sans",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "st",
+      "type": "text",
+      "text": "{battery_status}",
+      "x": 0.46,
+      "y": 0.5,
+      "w": 0.44,
+      "h": 0.14,
+      "size": 0.09,
+      "color": "#4B5563",
+      "font": "sans",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "tmp",
+      "type": "text",
+      "text": "{battery_temp}",
+      "x": 0.46,
+      "y": 0.66,
+      "w": 0.44,
+      "h": 0.13,
+      "size": 0.085,
+      "color": "#E11D48",
+      "font": "mono",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

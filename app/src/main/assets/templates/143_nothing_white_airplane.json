@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "name": "Nothing Airplane",
+  "category": "Nothing",
+  "recommendedSize": "2×2",
+  "tap": "open_airplane",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#F5F5F7"
+    ],
+    "radius": 0.24,
+    "stroke": "#E5E5EA",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "icon",
+      "x": 0.34,
+      "y": 0.12,
+      "w": 0.32,
+      "h": 0.3,
+      "iconName": "airplane",
+      "color": "#111114"
+    },
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.44,
+      "w": 0.8,
+      "h": 0.16,
+      "text": "Airplane",
+      "color": "#111114",
+      "size": 0.105,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "toggle_pill",
+      "x": 0.24,
+      "y": 0.68,
+      "w": 0.52,
+      "h": 0.2,
+      "color": "#D71921",
+      "track": "#E4E4E7",
+      "value": "0"
+    }
+  ]
+}

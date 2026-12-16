@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "name": "Obsidian Compass",
+  "category": "System",
+  "recommendedSize": "2×2",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#0B0D12",
+      "#141821"
+    ],
+    "shape": "circle",
+    "stroke": "#1E293B",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "compass",
+      "x": 0.05,
+      "y": 0.05,
+      "w": 0.9,
+      "h": 0.9,
+      "color": "#FFFFFF",
+      "track": "#334155",
+      "stroke": "#00B4FF"
+    }
+  ]
+}

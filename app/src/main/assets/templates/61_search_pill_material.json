@@ -1,0 +1,55 @@
+{
+  "name": "Quick Search Pill",
+  "category": "Material You",
+  "recommendedSize": "4\u00d71",
+  "materialYou": true,
+  "tap": "open_search",
+  "bg": {
+    "colors": [
+      "@dynamic_bg",
+      "@dynamic_bg2"
+    ],
+    "angle": 135,
+    "radius": 0.49,
+    "stroke": "@dynamic_stroke",
+    "strokeWidth": 1.4,
+    "shape": "pill"
+  },
+  "layers": [
+    {
+      "id": "ico",
+      "type": "icon",
+      "iconName": "search",
+      "x": 0.06,
+      "y": 0.24,
+      "w": 0.09,
+      "h": 0.52,
+      "color": "@dynamic_accent"
+    },
+    {
+      "id": "txt",
+      "type": "text",
+      "text": "Search the web...",
+      "x": 0.17,
+      "y": 0.24,
+      "w": 0.62,
+      "h": 0.52,
+      "size": 0.28,
+      "color": "@dynamic_text",
+      "font": "sans",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "mic",
+      "type": "icon",
+      "iconName": "mic",
+      "x": 0.84,
+      "y": 0.24,
+      "w": 0.09,
+      "h": 0.52,
+      "color": "@dynamic_accent"
+    }
+  ]
+}

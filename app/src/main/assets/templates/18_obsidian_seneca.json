@@ -1,0 +1,55 @@
+{
+  "name": "Obsidian Seneca",
+  "category": "Stoic",
+  "tap": "next_quote",
+  "tapLeft": "prev_quote",
+  "tapRight": "next_quote",
+  "bg": {
+    "colors": [
+      "#09090D",
+      "#15151E"
+    ],
+    "angle": 180,
+    "radius": 0.14,
+    "stroke": "#33FFFFFF"
+  },
+  "layers": [
+    {
+      "id": "top",
+      "type": "rect",
+      "x": 0.08,
+      "y": 0.13,
+      "w": 0.12,
+      "h": 0.02,
+      "color": "#E5B84B",
+      "radius": 0.5
+    },
+    {
+      "id": "q",
+      "type": "text",
+      "text": "{quote}",
+      "x": 0.08,
+      "y": 0.2,
+      "w": 0.84,
+      "h": 0.56,
+      "color": "#F2F2F7",
+      "size": 0.135,
+      "font": "serif",
+      "valign": "center",
+      "maxLines": 4
+    },
+    {
+      "id": "a",
+      "type": "text",
+      "text": "{author}",
+      "x": 0.08,
+      "y": 0.8,
+      "w": 0.84,
+      "h": 0.12,
+      "color": "#8E8E9E",
+      "size": 0.085,
+      "uppercase": true,
+      "maxLines": 1
+    }
+  ]
+}

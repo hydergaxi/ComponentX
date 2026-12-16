@@ -1,0 +1,61 @@
+{
+  "name": "Sakura Editorial",
+  "category": "Quotes",
+  "recommendedSize": "4\u00d72",
+  "tap": "next_quote",
+  "tapLeft": "prev_quote",
+  "tapRight": "next_quote",
+  "bg": {
+    "colors": [
+      "#FFF0F5",
+      "#FCE0EC"
+    ],
+    "angle": 145,
+    "radius": 0.22,
+    "stroke": "#F9B8D4",
+    "strokeWidth": 1.6,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "ico",
+      "type": "icon",
+      "iconName": "quote",
+      "x": 0.07,
+      "y": 0.12,
+      "w": 0.08,
+      "h": 0.16,
+      "color": "#DB2777"
+    },
+    {
+      "id": "q",
+      "type": "text",
+      "text": "{quote}",
+      "x": 0.07,
+      "y": 0.3,
+      "w": 0.86,
+      "h": 0.44,
+      "size": 0.135,
+      "color": "#3B0D24",
+      "font": "serif",
+      "italic": true,
+      "valign": "center",
+      "maxLines": 3
+    },
+    {
+      "id": "a",
+      "type": "text",
+      "text": "\u2014 {author}",
+      "x": 0.07,
+      "y": 0.76,
+      "w": 0.86,
+      "h": 0.14,
+      "size": 0.1,
+      "color": "#9D174D",
+      "font": "sans",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "Battery Bar",
+  "category": "Battery",
+  "tap": "refresh",
+  "bg": {
+    "colors": [
+      "#0B132B",
+      "#1C2541"
+    ],
+    "angle": 315,
+    "radius": 0.14,
+    "stroke": "#333AF2A0"
+  },
+  "layers": [
+    {
+      "id": "lbl",
+      "type": "text",
+      "text": "BATTERY  ·  {battery_status}",
+      "x": 0.08,
+      "y": 0.09,
+      "w": 0.84,
+      "h": 0.14,
+      "color": "#3AF2A0",
+      "size": 0.085,
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "val",
+      "type": "text",
+      "text": "{battery}",
+      "x": 0.08,
+      "y": 0.24,
+      "w": 0.84,
+      "h": 0.44,
+      "color": "#FFFFFF",
+      "size": 0.4,
+      "font": "light",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "prog",
+      "type": "progress",
+      "value": "battery",
+      "x": 0.08,
+      "y": 0.75,
+      "w": 0.84,
+      "h": 0.11,
+      "color": "#3AF2A0",
+      "track": "#33FFFFFF"
+    }
+  ]
+}

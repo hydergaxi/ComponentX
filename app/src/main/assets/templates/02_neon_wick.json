@@ -1,0 +1,69 @@
+{
+  "name": "Neon Wick",
+  "category": "Neon",
+  "tap": "next_quote",
+  "tapLeft": "prev_quote",
+  "tapRight": "next_quote",
+  "bg": {
+    "colors": [
+      "#080716",
+      "#1F0A3C"
+    ],
+    "angle": 135,
+    "radius": 0.14,
+    "stroke": "#88FF2E93",
+    "strokeWidth": 3
+  },
+  "layers": [
+    {
+      "id": "bar",
+      "type": "rect",
+      "x": 0.06,
+      "y": 0.14,
+      "w": 0.015,
+      "h": 0.72,
+      "color": "#00F5D4",
+      "radius": 0.5
+    },
+    {
+      "id": "tag",
+      "type": "text",
+      "text": "{quote_category}",
+      "x": 0.11,
+      "y": 0.12,
+      "w": 0.8,
+      "h": 0.12,
+      "color": "#FF2E93",
+      "size": 0.085,
+      "font": "mono",
+      "bold": true,
+      "maxLines": 1
+    },
+    {
+      "id": "quote",
+      "type": "text",
+      "text": "{quote}",
+      "x": 0.11,
+      "y": 0.25,
+      "w": 0.82,
+      "h": 0.5,
+      "color": "#F8F7FF",
+      "size": 0.16,
+      "bold": true,
+      "valign": "center"
+    },
+    {
+      "id": "author",
+      "type": "text",
+      "text": "{author}",
+      "x": 0.11,
+      "y": 0.78,
+      "w": 0.82,
+      "h": 0.12,
+      "color": "#00F5D4",
+      "size": 0.085,
+      "font": "mono",
+      "maxLines": 1
+    }
+  ]
+}

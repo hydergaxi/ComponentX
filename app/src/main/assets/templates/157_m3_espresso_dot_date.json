@@ -1,0 +1,54 @@
+{
+  "version": 2,
+  "name": "Espresso Dot Date",
+  "category": "Material You",
+  "recommendedSize": "2×2",
+  "tap": "open_calendar",
+  "bg": {
+    "colors": [
+      "#2B1D0E",
+      "#1F1409"
+    ],
+    "radius": 0.22,
+    "stroke": "#6B4E2E",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.1,
+      "w": 0.8,
+      "h": 0.14,
+      "text": "{month_name}",
+      "color": "#E6CBA8",
+      "size": 0.088,
+      "bold": true,
+      "uppercase": true,
+      "align": "center"
+    },
+    {
+      "type": "dotclock",
+      "x": 0.14,
+      "y": 0.28,
+      "w": 0.72,
+      "h": 0.44,
+      "text": "{day}",
+      "color": "#FAF0DC",
+      "track": "#4A341C"
+    },
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.78,
+      "w": 0.8,
+      "h": 0.14,
+      "text": "{weekday}",
+      "color": "#C4A47C",
+      "size": 0.084,
+      "bold": true,
+      "uppercase": true,
+      "align": "center"
+    }
+  ]
+}

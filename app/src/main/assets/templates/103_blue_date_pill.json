@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "name": "Blue Date Pill",
+  "category": "Calendar",
+  "recommendedSize": "2×1",
+  "tap": "open_calendar",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#F8FAFC"
+    ],
+    "radius": 0.28,
+    "stroke": "#E2E8F0",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "text",
+      "x": 0.08,
+      "y": 0.18,
+      "w": 0.34,
+      "h": 0.64,
+      "text": "{day}",
+      "color": "#0F172A",
+      "size": 0.46,
+      "bold": true,
+      "align": "center",
+      "valign": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.44,
+      "y": 0.2,
+      "w": 0.5,
+      "h": 0.26,
+      "text": "{weekday}",
+      "color": "#64748B",
+      "size": 0.16,
+      "bold": true,
+      "uppercase": true
+    },
+    {
+      "type": "text",
+      "x": 0.44,
+      "y": 0.48,
+      "w": 0.5,
+      "h": 0.34,
+      "text": "{month_name}",
+      "color": "#2563EB",
+      "size": 0.22,
+      "bold": true,
+      "uppercase": true
+    }
+  ]
+}

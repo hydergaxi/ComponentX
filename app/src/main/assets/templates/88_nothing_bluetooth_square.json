@@ -1,0 +1,79 @@
+{
+  "name": "Bluetooth Tile",
+  "category": "System",
+  "recommendedSize": "2\u00d72",
+  "tap": "open_bluetooth",
+  "bg": {
+    "colors": [
+      "#F8F9FA",
+      "#ECEFF4"
+    ],
+    "angle": 145,
+    "radius": 0.24,
+    "stroke": "#D5DAE0",
+    "strokeWidth": 1.5,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "disc",
+      "type": "circle",
+      "x": 0.35,
+      "y": 0.12,
+      "w": 0.3,
+      "h": 0.3,
+      "color": "#111827"
+    },
+    {
+      "id": "ico",
+      "type": "icon",
+      "iconName": "bluetooth",
+      "x": 0.41,
+      "y": 0.18,
+      "w": 0.18,
+      "h": 0.18,
+      "color": "#FFFFFF"
+    },
+    {
+      "id": "t1",
+      "type": "text",
+      "text": "Bluetooth",
+      "x": 0.12,
+      "y": 0.47,
+      "w": 0.76,
+      "h": 0.15,
+      "size": 0.11,
+      "color": "#111827",
+      "font": "sans",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "t2",
+      "type": "text",
+      "text": "On",
+      "x": 0.12,
+      "y": 0.74,
+      "w": 0.32,
+      "h": 0.15,
+      "size": 0.095,
+      "color": "#4B5563",
+      "font": "mono",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "tog",
+      "type": "toggle_pill",
+      "x": 0.48,
+      "y": 0.74,
+      "w": 0.4,
+      "h": 0.16,
+      "color": "#E11D48",
+      "stroke": "#FFFFFF"
+    }
+  ]
+}

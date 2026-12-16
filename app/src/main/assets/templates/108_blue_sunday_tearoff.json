@@ -1,0 +1,64 @@
+{
+  "version": 2,
+  "name": "Blue Tear-Off Date",
+  "category": "Calendar",
+  "recommendedSize": "2×2",
+  "tap": "open_calendar",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#F8FAFC"
+    ],
+    "radius": 0.22,
+    "stroke": "#E2E8F0",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "rect",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 0.28,
+      "color": "#2563EB",
+      "radius": 0.0
+    },
+    {
+      "type": "text",
+      "x": 0.08,
+      "y": 0.06,
+      "w": 0.84,
+      "h": 0.16,
+      "text": "{weekday}",
+      "color": "#FFFFFF",
+      "size": 0.105,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.08,
+      "y": 0.34,
+      "w": 0.84,
+      "h": 0.38,
+      "text": "{day}",
+      "color": "#0F172A",
+      "size": 0.34,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.08,
+      "y": 0.76,
+      "w": 0.84,
+      "h": 0.14,
+      "text": "{month_name}",
+      "color": "#64748B",
+      "size": 0.088,
+      "bold": true,
+      "uppercase": true,
+      "align": "center"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Glass Week Strip",
+  "category": "Calendar",
+  "recommendedSize": "4\u00d72",
+  "tap": "open_calendar",
+  "bg": {
+    "colors": [
+      "#24314A",
+      "#151D30"
+    ],
+    "angle": 135,
+    "radius": 0.22,
+    "stroke": "#55FFFFFF",
+    "strokeWidth": 1.5,
+    "opacity": 0.76,
+    "glass": true,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "mon",
+      "type": "text",
+      "text": "{month}",
+      "x": 0.07,
+      "y": 0.1,
+      "w": 0.56,
+      "h": 0.2,
+      "size": 0.13,
+      "color": "#FFFFFF",
+      "font": "sans",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "tm",
+      "type": "text",
+      "text": "{time}",
+      "x": 0.66,
+      "y": 0.1,
+      "w": 0.27,
+      "h": 0.2,
+      "size": 0.13,
+      "color": "#93C5FD",
+      "font": "mono",
+      "bold": true,
+      "align": "end",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "ws",
+      "type": "weekstrip",
+      "x": 0.06,
+      "y": 0.36,
+      "w": 0.88,
+      "h": 0.54,
+      "color": "#F8FAFC",
+      "stroke": "#38BDF8",
+      "track": "#94A3B8"
+    }
+  ]
+}

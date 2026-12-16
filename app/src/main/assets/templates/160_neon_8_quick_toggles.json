@@ -1,0 +1,266 @@
+{
+  "version": 2,
+  "name": "Neon Control Hub",
+  "category": "Neon",
+  "recommendedSize": "4×2",
+  "tap": "open_wifi",
+  "bg": {
+    "colors": [
+      "#0A1208",
+      "#111F0D"
+    ],
+    "radius": 0.18,
+    "stroke": "#3F6212",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "circle",
+      "x": 0.06,
+      "y": 0.07,
+      "w": 0.17,
+      "h": 0.3,
+      "color": "#84CC16"
+    },
+    {
+      "type": "icon",
+      "x": 0.1,
+      "y": 0.12,
+      "w": 0.09,
+      "h": 0.2,
+      "iconName": "wifi",
+      "color": "#0A1208"
+    },
+    {
+      "type": "text",
+      "x": 0.04,
+      "y": 0.39,
+      "w": 0.21,
+      "h": 0.1,
+      "text": "Wi-Fi",
+      "color": "#D9F99D",
+      "size": 0.064,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "circle",
+      "x": 0.29,
+      "y": 0.07,
+      "w": 0.17,
+      "h": 0.3,
+      "color": "#1F3316",
+      "stroke": "#84CC16",
+      "strokeWidth": 2
+    },
+    {
+      "type": "icon",
+      "x": 0.33,
+      "y": 0.12,
+      "w": 0.09,
+      "h": 0.2,
+      "iconName": "bluetooth",
+      "color": "#BEF264"
+    },
+    {
+      "type": "text",
+      "x": 0.27,
+      "y": 0.39,
+      "w": 0.21,
+      "h": 0.1,
+      "text": "Bluetooth",
+      "color": "#A3E635",
+      "size": 0.064,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "circle",
+      "x": 0.52,
+      "y": 0.07,
+      "w": 0.17,
+      "h": 0.3,
+      "color": "#1F3316",
+      "stroke": "#84CC16",
+      "strokeWidth": 2
+    },
+    {
+      "type": "icon",
+      "x": 0.56,
+      "y": 0.12,
+      "w": 0.09,
+      "h": 0.2,
+      "iconName": "mobile_data",
+      "color": "#BEF264"
+    },
+    {
+      "type": "text",
+      "x": 0.5,
+      "y": 0.39,
+      "w": 0.21,
+      "h": 0.1,
+      "text": "Data",
+      "color": "#A3E635",
+      "size": 0.064,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "circle",
+      "x": 0.75,
+      "y": 0.07,
+      "w": 0.17,
+      "h": 0.3,
+      "color": "#1F3316",
+      "stroke": "#84CC16",
+      "strokeWidth": 2
+    },
+    {
+      "type": "icon",
+      "x": 0.79,
+      "y": 0.12,
+      "w": 0.09,
+      "h": 0.2,
+      "iconName": "bolt",
+      "color": "#BEF264"
+    },
+    {
+      "type": "text",
+      "x": 0.73,
+      "y": 0.39,
+      "w": 0.21,
+      "h": 0.1,
+      "text": "{battery}",
+      "color": "#A3E635",
+      "size": 0.064,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "circle",
+      "x": 0.06,
+      "y": 0.53,
+      "w": 0.17,
+      "h": 0.3,
+      "color": "#1F3316",
+      "stroke": "#84CC16",
+      "strokeWidth": 2
+    },
+    {
+      "type": "icon",
+      "x": 0.1,
+      "y": 0.58,
+      "w": 0.09,
+      "h": 0.2,
+      "iconName": "brightness",
+      "color": "#BEF264"
+    },
+    {
+      "type": "text",
+      "x": 0.04,
+      "y": 0.85,
+      "w": 0.21,
+      "h": 0.1,
+      "text": "Display",
+      "color": "#A3E635",
+      "size": 0.062,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "circle",
+      "x": 0.29,
+      "y": 0.53,
+      "w": 0.17,
+      "h": 0.3,
+      "color": "#1F3316",
+      "stroke": "#84CC16",
+      "strokeWidth": 2
+    },
+    {
+      "type": "icon",
+      "x": 0.33,
+      "y": 0.58,
+      "w": 0.09,
+      "h": 0.2,
+      "iconName": "volume",
+      "color": "#BEF264"
+    },
+    {
+      "type": "text",
+      "x": 0.27,
+      "y": 0.85,
+      "w": 0.21,
+      "h": 0.1,
+      "text": "Sound",
+      "color": "#A3E635",
+      "size": 0.062,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "circle",
+      "x": 0.52,
+      "y": 0.53,
+      "w": 0.17,
+      "h": 0.3,
+      "color": "#1F3316",
+      "stroke": "#84CC16",
+      "strokeWidth": 2
+    },
+    {
+      "type": "icon",
+      "x": 0.56,
+      "y": 0.58,
+      "w": 0.09,
+      "h": 0.2,
+      "iconName": "location",
+      "color": "#BEF264"
+    },
+    {
+      "type": "text",
+      "x": 0.5,
+      "y": 0.85,
+      "w": 0.21,
+      "h": 0.1,
+      "text": "Location",
+      "color": "#A3E635",
+      "size": 0.062,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "circle",
+      "x": 0.75,
+      "y": 0.53,
+      "w": 0.17,
+      "h": 0.3,
+      "color": "#1F3316",
+      "stroke": "#84CC16",
+      "strokeWidth": 2
+    },
+    {
+      "type": "icon",
+      "x": 0.79,
+      "y": 0.58,
+      "w": 0.09,
+      "h": 0.2,
+      "iconName": "folder",
+      "color": "#BEF264"
+    },
+    {
+      "type": "text",
+      "x": 0.73,
+      "y": 0.85,
+      "w": 0.21,
+      "h": 0.1,
+      "text": "Storage",
+      "color": "#A3E635",
+      "size": 0.062,
+      "bold": true,
+      "align": "center"
+    }
+  ],
+  "tapLeft": "open_display",
+  "tapRight": "open_battery"
+}

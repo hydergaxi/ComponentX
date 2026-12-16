@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "name": "Clean White Compass",
+  "category": "System",
+  "recommendedSize": "2×2",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#F1F5F9"
+    ],
+    "shape": "circle",
+    "stroke": "#E2E8F0",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "compass",
+      "x": 0.05,
+      "y": 0.05,
+      "w": 0.9,
+      "h": 0.9,
+      "color": "#0F172A",
+      "track": "#CBD5E1",
+      "stroke": "#2563EB"
+    }
+  ]
+}

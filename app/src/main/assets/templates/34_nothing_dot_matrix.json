@@ -1,0 +1,76 @@
+{
+  "version": 2,
+  "name": "Nothing Dot Matrix",
+  "category": "Nothing",
+  "recommendedSize": "4\u00d72",
+  "tap": "refresh",
+  "bg": {
+    "colors": [
+      "#0D0D0F",
+      "#070709"
+    ],
+    "angle": 315,
+    "radius": 0.22,
+    "opacity": 1.0,
+    "shape": "squircle",
+    "stroke": "#26FFFFFF",
+    "strokeWidth": 1.2
+  },
+  "layers": [
+    {
+      "id": "lbl",
+      "type": "text",
+      "text": "YEAR // {year}",
+      "x": 0.07,
+      "y": 0.1,
+      "w": 0.5,
+      "h": 0.15,
+      "color": "#FF3B30",
+      "size": 0.1,
+      "font": "mono",
+      "bold": true,
+      "maxLines": 1
+    },
+    {
+      "id": "tm",
+      "type": "text",
+      "text": "{time}",
+      "x": 0.58,
+      "y": 0.09,
+      "w": 0.35,
+      "h": 0.17,
+      "color": "#FFFFFF",
+      "size": 0.13,
+      "font": "mono",
+      "bold": true,
+      "align": "end",
+      "maxLines": 1
+    },
+    {
+      "id": "dots",
+      "type": "dots",
+      "value": "year_progress",
+      "x": 0.07,
+      "y": 0.3,
+      "w": 0.86,
+      "h": 0.44,
+      "color": "#FF3B30",
+      "track": "#26FFFFFF",
+      "cols": 15,
+      "rows": 3
+    },
+    {
+      "id": "ft",
+      "type": "text",
+      "text": "{date}  \u00b7  DAY TRACKER",
+      "x": 0.07,
+      "y": 0.79,
+      "w": 0.86,
+      "h": 0.12,
+      "color": "#8E8E93",
+      "size": 0.085,
+      "font": "mono",
+      "maxLines": 1
+    }
+  ]
+}

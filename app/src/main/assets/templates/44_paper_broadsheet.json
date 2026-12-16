@@ -1,0 +1,84 @@
+{
+  "name": "Paper Broadsheet",
+  "category": "Light",
+  "recommendedSize": "4×2",
+  "tap": "next_quote",
+  "bg": {
+    "colors": [
+      "#FAF6EE",
+      "#EFE8DA"
+    ],
+    "angle": 180,
+    "radius": 0.16,
+    "stroke": "#D8CFC0",
+    "strokeWidth": 1.6,
+    "shape": "rounded"
+  },
+  "layers": [
+    {
+      "id": "mast",
+      "type": "text",
+      "text": "The Daily Chronicle",
+      "x": 0.07,
+      "y": 0.08,
+      "w": 0.86,
+      "h": 0.22,
+      "size": 0.17,
+      "color": "#1C1917",
+      "font": "serif",
+      "bold": true,
+      "align": "center",
+      "valign": "center"
+    },
+    {
+      "id": "rule1",
+      "type": "rect",
+      "x": 0.07,
+      "y": 0.32,
+      "w": 0.86,
+      "h": 0.015,
+      "color": "#A8A29E",
+      "radius": 0.5
+    },
+    {
+      "id": "meta",
+      "type": "text",
+      "text": "{weekday}, {day} {month_short} · {time}",
+      "x": 0.07,
+      "y": 0.35,
+      "w": 0.86,
+      "h": 0.13,
+      "size": 0.09,
+      "color": "#57534E",
+      "font": "serif",
+      "align": "center",
+      "valign": "center"
+    },
+    {
+      "id": "rule2",
+      "type": "rect",
+      "x": 0.07,
+      "y": 0.5,
+      "w": 0.86,
+      "h": 0.012,
+      "color": "#D6D3D1",
+      "radius": 0.5
+    },
+    {
+      "id": "quote",
+      "type": "text",
+      "text": "{quote}",
+      "x": 0.08,
+      "y": 0.54,
+      "w": 0.84,
+      "h": 0.38,
+      "size": 0.12,
+      "color": "#292524",
+      "font": "serif",
+      "italic": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 2
+    }
+  ]
+}

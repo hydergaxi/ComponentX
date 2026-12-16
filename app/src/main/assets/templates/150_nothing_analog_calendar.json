@@ -1,0 +1,51 @@
+{
+  "version": 2,
+  "name": "Nothing Dial & Month",
+  "category": "Nothing",
+  "recommendedSize": "4×2",
+  "tap": "open_calendar",
+  "bg": {
+    "colors": [
+      "#141416",
+      "#0D0D0F"
+    ],
+    "radius": 0.18,
+    "stroke": "#2A2A2E",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "clock",
+      "x": 0.04,
+      "y": 0.12,
+      "w": 0.38,
+      "h": 0.76,
+      "font": "nothing",
+      "color": "#FFFFFF",
+      "track": "#52525B",
+      "stroke": "#D71921"
+    },
+    {
+      "type": "text",
+      "x": 0.46,
+      "y": 0.08,
+      "w": 0.48,
+      "h": 0.12,
+      "text": "{date}",
+      "color": "#A1A1AA",
+      "size": 0.072,
+      "font": "mono",
+      "uppercase": true,
+      "align": "center"
+    },
+    {
+      "type": "calendar",
+      "x": 0.45,
+      "y": 0.22,
+      "w": 0.51,
+      "h": 0.7,
+      "color": "#D71921",
+      "track": "#FFFFFF"
+    }
+  ]
+}

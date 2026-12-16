@@ -1,0 +1,75 @@
+{
+  "name": "Sage Analog Duo",
+  "category": "Material You",
+  "recommendedSize": "4\u00d72",
+  "tap": "open_alarm",
+  "bg": {
+    "colors": [
+      "#142A1D",
+      "#0D1E14"
+    ],
+    "angle": 145,
+    "radius": 0.24,
+    "stroke": "#3B6E4C",
+    "strokeWidth": 1.5,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "clk",
+      "type": "clock",
+      "x": 0.07,
+      "y": 0.12,
+      "w": 0.36,
+      "h": 0.76,
+      "color": "#DCFCE7",
+      "stroke": "#4ADE80",
+      "track": "#3F624C"
+    },
+    {
+      "id": "wk",
+      "type": "text",
+      "text": "{weekday}",
+      "x": 0.48,
+      "y": 0.16,
+      "w": 0.45,
+      "h": 0.16,
+      "size": 0.12,
+      "color": "#86EFAC",
+      "font": "mono",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "tm",
+      "type": "text",
+      "text": "{time}",
+      "x": 0.48,
+      "y": 0.34,
+      "w": 0.45,
+      "h": 0.34,
+      "size": 0.3,
+      "color": "#FFFFFF",
+      "font": "sans",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "dt",
+      "type": "text",
+      "text": "{date}",
+      "x": 0.48,
+      "y": 0.7,
+      "w": 0.45,
+      "h": 0.16,
+      "size": 0.11,
+      "color": "#A7F3D0",
+      "font": "sans",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

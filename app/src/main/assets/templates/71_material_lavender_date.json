@@ -1,0 +1,67 @@
+{
+  "name": "Lavender Scallop",
+  "category": "Material You",
+  "recommendedSize": "2\u00d72",
+  "tap": "open_calendar",
+  "bg": {
+    "colors": [
+      "#EDE9FE",
+      "#DDD6FE"
+    ],
+    "angle": 135,
+    "radius": 0.45,
+    "stroke": "#A78BFA",
+    "strokeWidth": 2.0,
+    "shape": "scallop"
+  },
+  "layers": [
+    {
+      "id": "wk",
+      "type": "text",
+      "text": "{weekday_short}",
+      "x": 0.2,
+      "y": 0.2,
+      "w": 0.6,
+      "h": 0.14,
+      "size": 0.1,
+      "color": "#6D28D9",
+      "font": "mono",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "day",
+      "type": "text",
+      "text": "{day}",
+      "x": 0.2,
+      "y": 0.34,
+      "w": 0.6,
+      "h": 0.34,
+      "size": 0.3,
+      "color": "#2E1065",
+      "font": "serif",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "mon",
+      "type": "text",
+      "text": "{month_short}",
+      "x": 0.2,
+      "y": 0.68,
+      "w": 0.6,
+      "h": 0.14,
+      "size": 0.1,
+      "color": "#5B21B6",
+      "font": "mono",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

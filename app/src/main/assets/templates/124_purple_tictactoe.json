@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "name": "Purple Tic-Tac-Toe",
+  "category": "Fun",
+  "recommendedSize": "2×2",
+  "tap": "ttt_play",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#FAF5FF"
+    ],
+    "radius": 0.22,
+    "stroke": "#E9D5FF",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "tictactoe",
+      "x": 0.1,
+      "y": 0.1,
+      "w": 0.8,
+      "h": 0.8,
+      "color": "#1E1B4B",
+      "stroke": "#7C3AED",
+      "track": "#F3E8FF"
+    }
+  ]
+}

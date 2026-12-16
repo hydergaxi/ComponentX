@@ -1,0 +1,57 @@
+{
+  "name": "Nothing Power Ring",
+  "category": "Battery",
+  "recommendedSize": "2\u00d72",
+  "tap": "open_battery",
+  "bg": {
+    "colors": [
+      "#F8F9FA",
+      "#EBEEF2"
+    ],
+    "angle": 145,
+    "radius": 0.49,
+    "stroke": "#D5DAE0",
+    "strokeWidth": 1.6,
+    "shape": "pill"
+  },
+  "layers": [
+    {
+      "id": "ring",
+      "type": "ring",
+      "value": "battery",
+      "x": 0.1,
+      "y": 0.1,
+      "w": 0.8,
+      "h": 0.8,
+      "color": "#E11D48",
+      "track": "#D1D5DB",
+      "strokeWidth": 12
+    },
+    {
+      "id": "pct",
+      "type": "text",
+      "text": "{battery}",
+      "x": 0.22,
+      "y": 0.32,
+      "w": 0.56,
+      "h": 0.24,
+      "size": 0.2,
+      "color": "#111827",
+      "font": "mono",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "ico",
+      "type": "icon",
+      "iconName": "bolt",
+      "x": 0.42,
+      "y": 0.58,
+      "w": 0.16,
+      "h": 0.18,
+      "color": "#E11D48"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "version": 2,
+  "name": "Blue Tasks Badge",
+  "category": "Todo",
+  "recommendedSize": "4×2",
+  "tap": "toggle_todo",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#F8FAFC"
+    ],
+    "radius": 0.16,
+    "stroke": "#E2E8F0",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "rect",
+      "x": 0.04,
+      "y": 0.1,
+      "w": 0.22,
+      "h": 0.8,
+      "color": "#2563EB",
+      "radius": 0.2
+    },
+    {
+      "type": "text",
+      "x": 0.05,
+      "y": 0.22,
+      "w": 0.2,
+      "h": 0.36,
+      "text": "{todo_open_count}",
+      "color": "#FFFFFF",
+      "size": 0.26,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.05,
+      "y": 0.62,
+      "w": 0.2,
+      "h": 0.16,
+      "text": "Tasks",
+      "color": "#DBEAFE",
+      "size": 0.078,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.31,
+      "y": 0.14,
+      "w": 0.64,
+      "h": 0.18,
+      "text": "{todo_1}",
+      "color": "#0F172A",
+      "size": 0.086,
+      "bold": true,
+      "maxLines": 1
+    },
+    {
+      "type": "rect",
+      "x": 0.31,
+      "y": 0.36,
+      "w": 0.63,
+      "h": 0.01,
+      "color": "#E2E8F0",
+      "radius": 0.5
+    },
+    {
+      "type": "text",
+      "x": 0.31,
+      "y": 0.41,
+      "w": 0.64,
+      "h": 0.18,
+      "text": "{todo_2}",
+      "color": "#334155",
+      "size": 0.084,
+      "maxLines": 1
+    },
+    {
+      "type": "rect",
+      "x": 0.31,
+      "y": 0.63,
+      "w": 0.63,
+      "h": 0.01,
+      "color": "#E2E8F0",
+      "radius": 0.5
+    },
+    {
+      "type": "text",
+      "x": 0.31,
+      "y": 0.68,
+      "w": 0.64,
+      "h": 0.18,
+      "text": "{todo_3}",
+      "color": "#64748B",
+      "size": 0.082,
+      "maxLines": 1
+    }
+  ]
+}

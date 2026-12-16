@@ -1,0 +1,78 @@
+{
+  "name": "Flip a Coin",
+  "category": "Fun",
+  "recommendedSize": "2\u00d72",
+  "tap": "flip_coin",
+  "bg": {
+    "colors": [
+      "#D7E8CF",
+      "#BBD7B0"
+    ],
+    "angle": 145,
+    "radius": 0.26,
+    "stroke": "#8BB57D",
+    "strokeWidth": 1.8,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "hdr",
+      "type": "text",
+      "text": "FLIP A COIN",
+      "x": 0.1,
+      "y": 0.09,
+      "w": 0.8,
+      "h": 0.12,
+      "size": 0.088,
+      "color": "#1E3A24",
+      "font": "mono",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "coin",
+      "type": "circle",
+      "x": 0.21,
+      "y": 0.24,
+      "w": 0.58,
+      "h": 0.52,
+      "color": "#1F3D27",
+      "stroke": "#6EA65F",
+      "strokeWidth": 3.5
+    },
+    {
+      "id": "res",
+      "type": "text",
+      "text": "{coin_result}",
+      "x": 0.28,
+      "y": 0.4,
+      "w": 0.44,
+      "h": 0.2,
+      "size": 0.115,
+      "color": "#ECF7E6",
+      "font": "sans",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "tap",
+      "type": "text",
+      "text": "TAP TO FLIP",
+      "x": 0.14,
+      "y": 0.81,
+      "w": 0.72,
+      "h": 0.11,
+      "size": 0.072,
+      "color": "#2D5236",
+      "font": "mono",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

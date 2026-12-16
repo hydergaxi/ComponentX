@@ -1,0 +1,61 @@
+{
+  "name": "Cyber Battery Cell",
+  "category": "Cyber",
+  "recommendedSize": "4×2",
+  "tap": "open_battery",
+  "bg": {
+    "colors": [
+      "#121210",
+      "#080807"
+    ],
+    "angle": 135,
+    "radius": 0.22,
+    "stroke": "#FACC15",
+    "strokeWidth": 1.8,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "cell",
+      "type": "battery_glyph",
+      "value": "battery",
+      "x": 0.07,
+      "y": 0.28,
+      "w": 0.34,
+      "h": 0.44,
+      "color": "#FACC15",
+      "stroke": "#FACC15",
+      "track": "#27272A"
+    },
+    {
+      "id": "pct",
+      "type": "text",
+      "text": "{battery}",
+      "x": 0.46,
+      "y": 0.16,
+      "w": 0.47,
+      "h": 0.38,
+      "size": 0.34,
+      "color": "#FFFFFF",
+      "font": "mono",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "st",
+      "type": "text",
+      "text": "{battery_status} · {battery_temp}",
+      "x": 0.46,
+      "y": 0.58,
+      "w": 0.47,
+      "h": 0.18,
+      "size": 0.11,
+      "color": "#FACC15",
+      "font": "mono",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

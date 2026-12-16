@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "name": "Nothing Vinyl Spin",
+  "category": "Media",
+  "recommendedSize": "2×2",
+  "tap": "media_play_pause",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#F4F4F6"
+    ],
+    "shape": "circle",
+    "stroke": "#E4E4E7",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "vinyl",
+      "x": 0.06,
+      "y": 0.06,
+      "w": 0.88,
+      "h": 0.88,
+      "color": "#D71921",
+      "track": "#111114",
+      "stroke": "#D71921"
+    }
+  ]
+}

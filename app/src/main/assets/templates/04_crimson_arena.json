@@ -1,0 +1,47 @@
+{
+  "name": "Crimson Arena",
+  "category": "Quotes",
+  "tap": "next_quote",
+  "tapLeft": "prev_quote",
+  "tapRight": "next_quote",
+  "bg": {
+    "colors": [
+      "#1A080C",
+      "#5E111E"
+    ],
+    "angle": 315,
+    "radius": 0.14,
+    "stroke": "#44FF6B6B"
+  },
+  "layers": [
+    {
+      "id": "quote",
+      "type": "text",
+      "text": "{quote}",
+      "x": 0.08,
+      "y": 0.14,
+      "w": 0.84,
+      "h": 0.58,
+      "color": "#FFFFFF",
+      "size": 0.18,
+      "font": "serif",
+      "bold": true,
+      "align": "center",
+      "valign": "center"
+    },
+    {
+      "id": "author",
+      "type": "text",
+      "text": "— {author}",
+      "x": 0.08,
+      "y": 0.78,
+      "w": 0.84,
+      "h": 0.14,
+      "color": "#FFB4A2",
+      "size": 0.09,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

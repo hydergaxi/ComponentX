@@ -1,0 +1,71 @@
+{
+  "version": 2,
+  "name": "Mini Power Pill",
+  "category": "Battery",
+  "recommendedSize": "2\u00d71",
+  "tap": "refresh",
+  "bg": {
+    "colors": [
+      "#141E2B",
+      "#0C121B"
+    ],
+    "angle": 315,
+    "radius": 0.48,
+    "opacity": 1.0,
+    "glass": true,
+    "shape": "pill",
+    "stroke": "#4430D158",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "id": "ring",
+      "type": "ring",
+      "value": "battery",
+      "x": 0.08,
+      "y": 0.15,
+      "w": 0.34,
+      "h": 0.7,
+      "color": "#30D158",
+      "track": "#28FFFFFF",
+      "strokeWidth": 14.0
+    },
+    {
+      "id": "ic",
+      "type": "icon",
+      "iconName": "bolt",
+      "x": 0.17,
+      "y": 0.32,
+      "w": 0.16,
+      "h": 0.36,
+      "color": "#30D158"
+    },
+    {
+      "id": "pct",
+      "type": "text",
+      "text": "{battery}",
+      "x": 0.46,
+      "y": 0.16,
+      "w": 0.46,
+      "h": 0.42,
+      "color": "#FFFFFF",
+      "size": 0.32,
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "st",
+      "type": "text",
+      "text": "{battery_status}",
+      "x": 0.46,
+      "y": 0.58,
+      "w": 0.46,
+      "h": 0.24,
+      "color": "#8E8E93",
+      "size": 0.14,
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

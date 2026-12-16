@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "name": "Purple AI Search",
+  "category": "Material You",
+  "recommendedSize": "4×1",
+  "tap": "open_search",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#FAF5FF"
+    ],
+    "shape": "pill",
+    "stroke": "#E9D5FF",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "icon",
+      "x": 0.06,
+      "y": 0.22,
+      "w": 0.1,
+      "h": 0.56,
+      "iconName": "google_g",
+      "color": "#4285F4"
+    },
+    {
+      "type": "text",
+      "x": 0.18,
+      "y": 0.26,
+      "w": 0.56,
+      "h": 0.48,
+      "text": "Search or ask AI...",
+      "color": "#6B7280",
+      "size": 0.26,
+      "valign": "center"
+    },
+    {
+      "type": "rect",
+      "x": 0.78,
+      "y": 0.08,
+      "w": 0.2,
+      "h": 0.84,
+      "color": "#7C3AED",
+      "radius": 0.5
+    },
+    {
+      "type": "icon",
+      "x": 0.83,
+      "y": 0.22,
+      "w": 0.1,
+      "h": 0.56,
+      "iconName": "sparkle",
+      "color": "#FFFFFF"
+    }
+  ]
+}

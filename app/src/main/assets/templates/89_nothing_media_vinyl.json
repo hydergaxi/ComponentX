@@ -1,0 +1,105 @@
+{
+  "name": "Nothing Media White",
+  "category": "Media",
+  "recommendedSize": "4\u00d72",
+  "tap": "media_play_pause",
+  "tapLeft": "media_prev",
+  "tapRight": "media_next",
+  "bg": {
+    "colors": [
+      "#F8F9FA",
+      "#ECEFF4"
+    ],
+    "angle": 145,
+    "radius": 0.22,
+    "stroke": "#D5DAE0",
+    "strokeWidth": 1.5,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "disc",
+      "type": "circle",
+      "x": 0.07,
+      "y": 0.16,
+      "w": 0.26,
+      "h": 0.68,
+      "color": "#111827"
+    },
+    {
+      "id": "dot",
+      "type": "circle",
+      "x": 0.16,
+      "y": 0.4,
+      "w": 0.08,
+      "h": 0.2,
+      "color": "#E11D48"
+    },
+    {
+      "id": "hdr",
+      "type": "text",
+      "text": "NOW PLAYING",
+      "x": 0.37,
+      "y": 0.14,
+      "w": 0.56,
+      "h": 0.16,
+      "size": 0.105,
+      "color": "#6B7280",
+      "font": "mono",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "wave",
+      "type": "waveform",
+      "value": "vol_media_progress",
+      "x": 0.37,
+      "y": 0.34,
+      "w": 0.56,
+      "h": 0.22,
+      "color": "#E11D48",
+      "track": "#CBD5E1",
+      "cols": 14
+    },
+    {
+      "id": "pi",
+      "type": "icon",
+      "iconName": "prev",
+      "x": 0.38,
+      "y": 0.64,
+      "w": 0.1,
+      "h": 0.2,
+      "color": "#111827"
+    },
+    {
+      "id": "pl_c",
+      "type": "circle",
+      "x": 0.56,
+      "y": 0.6,
+      "w": 0.14,
+      "h": 0.28,
+      "color": "#E11D48"
+    },
+    {
+      "id": "pl",
+      "type": "icon",
+      "iconName": "play",
+      "x": 0.59,
+      "y": 0.66,
+      "w": 0.08,
+      "h": 0.16,
+      "color": "#FFFFFF"
+    },
+    {
+      "id": "ni",
+      "type": "icon",
+      "iconName": "next",
+      "x": 0.78,
+      "y": 0.64,
+      "w": 0.1,
+      "h": 0.2,
+      "color": "#111827"
+    }
+  ]
+}

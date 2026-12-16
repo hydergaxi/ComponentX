@@ -1,0 +1,93 @@
+{
+  "name": "Clay Reminders",
+  "category": "Clay",
+  "recommendedSize": "4\u00d72",
+  "tap": "toggle_todo",
+  "bg": {
+    "colors": [
+      "#F0F9FF",
+      "#E0F2FE"
+    ],
+    "angle": 145,
+    "radius": 0.24,
+    "stroke": "#FFFFFF",
+    "strokeWidth": 2.2,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "hdr",
+      "type": "text",
+      "text": "REMINDERS",
+      "x": 0.07,
+      "y": 0.1,
+      "w": 0.48,
+      "h": 0.16,
+      "size": 0.12,
+      "color": "#0284C7",
+      "font": "sans",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "sum",
+      "type": "text",
+      "text": "{todo_summary}",
+      "x": 0.58,
+      "y": 0.1,
+      "w": 0.35,
+      "h": 0.16,
+      "size": 0.11,
+      "color": "#0369A1",
+      "font": "mono",
+      "bold": true,
+      "align": "end",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "t1",
+      "type": "text",
+      "text": "{todo_1}",
+      "x": 0.07,
+      "y": 0.3,
+      "w": 0.86,
+      "h": 0.18,
+      "size": 0.12,
+      "color": "#0F172A",
+      "font": "sans",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "t2",
+      "type": "text",
+      "text": "{todo_2}",
+      "x": 0.07,
+      "y": 0.5,
+      "w": 0.86,
+      "h": 0.18,
+      "size": 0.12,
+      "color": "#334155",
+      "font": "sans",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "t3",
+      "type": "text",
+      "text": "{todo_3}",
+      "x": 0.07,
+      "y": 0.7,
+      "w": 0.86,
+      "h": 0.18,
+      "size": 0.12,
+      "color": "#475569",
+      "font": "sans",
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

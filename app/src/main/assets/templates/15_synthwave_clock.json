@@ -1,0 +1,56 @@
+{
+  "name": "Synthwave Horizon",
+  "category": "Neon",
+  "tap": "refresh",
+  "bg": {
+    "colors": [
+      "#120428",
+      "#4B0E59",
+      "#C9184A"
+    ],
+    "angle": 160,
+    "radius": 0.16,
+    "stroke": "#6600F5D4"
+  },
+  "layers": [
+    {
+      "id": "sun",
+      "type": "circle",
+      "x": 0.66,
+      "y": 0.14,
+      "w": 0.26,
+      "h": 0.52,
+      "color": "#FFBE0B",
+      "alpha": 0.9
+    },
+    {
+      "id": "t",
+      "type": "text",
+      "text": "{time}",
+      "x": 0.07,
+      "y": 0.16,
+      "w": 0.62,
+      "h": 0.48,
+      "color": "#FFFFFF",
+      "size": 0.42,
+      "bold": true,
+      "shadow": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "d",
+      "type": "text",
+      "text": "{date}  //  {battery}",
+      "x": 0.07,
+      "y": 0.68,
+      "w": 0.86,
+      "h": 0.18,
+      "color": "#00F5D4",
+      "size": 0.1,
+      "font": "mono",
+      "bold": true,
+      "maxLines": 1
+    }
+  ]
+}

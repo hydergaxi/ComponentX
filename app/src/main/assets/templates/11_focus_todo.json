@@ -1,0 +1,94 @@
+{
+  "name": "Focus To-Do",
+  "category": "Todo",
+  "tap": "toggle_todo",
+  "description": "Tap widget to check off your next task.",
+  "bg": {
+    "colors": [
+      "#111820",
+      "#1B2838"
+    ],
+    "angle": 180,
+    "radius": 0.15,
+    "stroke": "#3338BDF8"
+  },
+  "layers": [
+    {
+      "id": "hdr",
+      "type": "text",
+      "text": "TODAY'S FOCUS",
+      "x": 0.07,
+      "y": 0.09,
+      "w": 0.55,
+      "h": 0.13,
+      "color": "#38BDF8",
+      "size": 0.085,
+      "bold": true,
+      "maxLines": 1
+    },
+    {
+      "id": "sum",
+      "type": "text",
+      "text": "{todo_summary}",
+      "x": 0.62,
+      "y": 0.09,
+      "w": 0.31,
+      "h": 0.13,
+      "color": "#94A3B8",
+      "size": 0.08,
+      "font": "mono",
+      "align": "end",
+      "maxLines": 1
+    },
+    {
+      "id": "t1",
+      "type": "text",
+      "text": "{todo_1}",
+      "x": 0.07,
+      "y": 0.26,
+      "w": 0.86,
+      "h": 0.16,
+      "color": "#F8FAFC",
+      "size": 0.11,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "t2",
+      "type": "text",
+      "text": "{todo_2}",
+      "x": 0.07,
+      "y": 0.44,
+      "w": 0.86,
+      "h": 0.16,
+      "color": "#E2E8F0",
+      "size": 0.11,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "t3",
+      "type": "text",
+      "text": "{todo_3}",
+      "x": 0.07,
+      "y": 0.62,
+      "w": 0.86,
+      "h": 0.16,
+      "color": "#CBD5E1",
+      "size": 0.11,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "prog",
+      "type": "progress",
+      "value": "todo_progress",
+      "x": 0.07,
+      "y": 0.83,
+      "w": 0.86,
+      "h": 0.07,
+      "color": "#38BDF8",
+      "track": "#22FFFFFF"
+    }
+  ]
+}

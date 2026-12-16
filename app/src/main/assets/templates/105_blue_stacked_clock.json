@@ -1,0 +1,67 @@
+{
+  "version": 2,
+  "name": "Blue Stacked Time",
+  "category": "Clock",
+  "recommendedSize": "2×2",
+  "tap": "open_alarm",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#F8FAFC"
+    ],
+    "radius": 0.22,
+    "stroke": "#E2E8F0",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.08,
+      "w": 0.8,
+      "h": 0.24,
+      "text": "{hour}",
+      "color": "#2563EB",
+      "size": 0.22,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.32,
+      "w": 0.8,
+      "h": 0.24,
+      "text": "{minute}",
+      "color": "#0F172A",
+      "size": 0.22,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.56,
+      "w": 0.8,
+      "h": 0.2,
+      "text": "{time_sec}",
+      "color": "#94A3B8",
+      "size": 0.18,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.8,
+      "w": 0.8,
+      "h": 0.12,
+      "text": "{day} {weekday}",
+      "color": "#334155",
+      "size": 0.078,
+      "bold": true,
+      "uppercase": true,
+      "align": "center"
+    }
+  ]
+}

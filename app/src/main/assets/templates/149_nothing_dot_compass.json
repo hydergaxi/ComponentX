@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "name": "Nothing Dot Compass",
+  "category": "Nothing",
+  "recommendedSize": "2×2",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#F4F4F6"
+    ],
+    "shape": "circle",
+    "stroke": "#E4E4E7",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "compass",
+      "x": 0.05,
+      "y": 0.05,
+      "w": 0.9,
+      "h": 0.9,
+      "font": "dot",
+      "color": "#111114",
+      "track": "#D4D4D8",
+      "stroke": "#D71921"
+    }
+  ]
+}

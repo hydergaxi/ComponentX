@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "name": "Nothing Alarm Card",
+  "category": "Nothing",
+  "recommendedSize": "4×2",
+  "tap": "open_alarm",
+  "bg": {
+    "colors": [
+      "#141416",
+      "#0D0D0F"
+    ],
+    "radius": 0.18,
+    "stroke": "#2A2A2E",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "text",
+      "x": 0.07,
+      "y": 0.16,
+      "w": 0.58,
+      "h": 0.36,
+      "text": "{next_alarm}",
+      "color": "#FFFFFF",
+      "size": 0.24,
+      "bold": true,
+      "maxLines": 1
+    },
+    {
+      "type": "text",
+      "x": 0.07,
+      "y": 0.62,
+      "w": 0.54,
+      "h": 0.16,
+      "text": "NEXT ALARM · {weekday_short}",
+      "color": "#A1A1AA",
+      "size": 0.088,
+      "font": "mono"
+    },
+    {
+      "type": "icon",
+      "x": 0.74,
+      "y": 0.16,
+      "w": 0.18,
+      "h": 0.32,
+      "iconName": "alarm",
+      "color": "#D71921"
+    },
+    {
+      "type": "toggle_pill",
+      "x": 0.7,
+      "y": 0.58,
+      "w": 0.24,
+      "h": 0.24,
+      "color": "#D71921",
+      "track": "#27272A",
+      "value": "1"
+    }
+  ]
+}

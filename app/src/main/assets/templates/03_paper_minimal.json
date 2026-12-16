@@ -1,0 +1,55 @@
+{
+  "name": "Paper Minimal",
+  "category": "Light",
+  "tap": "next_quote",
+  "tapLeft": "prev_quote",
+  "tapRight": "next_quote",
+  "bg": {
+    "colors": [
+      "#FAF7F0",
+      "#EFE9DC"
+    ],
+    "angle": 180,
+    "radius": 0.14,
+    "stroke": "#221A1A1A"
+  },
+  "layers": [
+    {
+      "id": "quote",
+      "type": "text",
+      "text": "{quote}",
+      "x": 0.08,
+      "y": 0.14,
+      "w": 0.84,
+      "h": 0.56,
+      "color": "#1A1A22",
+      "size": 0.135,
+      "font": "serif",
+      "valign": "center",
+      "maxLines": 4
+    },
+    {
+      "id": "line",
+      "type": "rect",
+      "x": 0.08,
+      "y": 0.74,
+      "w": 0.14,
+      "h": 0.018,
+      "color": "#B88A44",
+      "radius": 0.5
+    },
+    {
+      "id": "author",
+      "type": "text",
+      "text": "{author}",
+      "x": 0.08,
+      "y": 0.79,
+      "w": 0.84,
+      "h": 0.13,
+      "color": "#5C5C68",
+      "size": 0.085,
+      "bold": true,
+      "maxLines": 1
+    }
+  ]
+}

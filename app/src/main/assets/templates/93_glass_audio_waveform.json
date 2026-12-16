@@ -1,0 +1,80 @@
+{
+  "name": "Glass Soundwave",
+  "category": "Glass",
+  "recommendedSize": "4\u00d72",
+  "tap": "media_play_pause",
+  "tapLeft": "media_prev",
+  "tapRight": "media_next",
+  "bg": {
+    "colors": [
+      "#312E81",
+      "#1E1B4B"
+    ],
+    "angle": 135,
+    "radius": 0.22,
+    "stroke": "#66FFFFFF",
+    "strokeWidth": 1.5,
+    "opacity": 0.78,
+    "glass": true,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "hdr",
+      "type": "text",
+      "text": "AUDIO \u00b7 VOLUME {vol_media}",
+      "x": 0.07,
+      "y": 0.12,
+      "w": 0.86,
+      "h": 0.16,
+      "size": 0.105,
+      "color": "#C4B5FD",
+      "font": "mono",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "wave",
+      "type": "waveform",
+      "value": "vol_media_progress",
+      "x": 0.07,
+      "y": 0.34,
+      "w": 0.86,
+      "h": 0.26,
+      "color": "#A78BFA",
+      "track": "#33FFFFFF",
+      "cols": 16
+    },
+    {
+      "id": "pi",
+      "type": "icon",
+      "iconName": "prev",
+      "x": 0.22,
+      "y": 0.68,
+      "w": 0.1,
+      "h": 0.2,
+      "color": "#E0E7FF"
+    },
+    {
+      "id": "pl",
+      "type": "icon",
+      "iconName": "play",
+      "x": 0.45,
+      "y": 0.66,
+      "w": 0.1,
+      "h": 0.24,
+      "color": "#FFFFFF"
+    },
+    {
+      "id": "ni",
+      "type": "icon",
+      "iconName": "next",
+      "x": 0.68,
+      "y": 0.68,
+      "w": 0.1,
+      "h": 0.2,
+      "color": "#E0E7FF"
+    }
+  ]
+}

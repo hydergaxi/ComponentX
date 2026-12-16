@@ -1,0 +1,91 @@
+{
+  "version": 2,
+  "name": "Cyber Audio Matrix",
+  "category": "Cyber",
+  "recommendedSize": "2×2",
+  "tap": "media_play_pause",
+  "bg": {
+    "colors": [
+      "#0D0D0F",
+      "#151519"
+    ],
+    "radius": 0.22,
+    "stroke": "#27272A",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "text",
+      "x": 0.08,
+      "y": 0.08,
+      "w": 0.84,
+      "h": 0.13,
+      "text": "MEDIA DECK",
+      "color": "#FAFAFA",
+      "size": 0.082,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.08,
+      "y": 0.21,
+      "w": 0.84,
+      "h": 0.1,
+      "text": "VOL {vol_media}",
+      "color": "#FACC15",
+      "size": 0.068,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "icon",
+      "x": 0.12,
+      "y": 0.39,
+      "w": 0.18,
+      "h": 0.18,
+      "iconName": "prev",
+      "color": "#FAFAFA"
+    },
+    {
+      "type": "circle",
+      "x": 0.37,
+      "y": 0.35,
+      "w": 0.26,
+      "h": 0.26,
+      "color": "#FACC15"
+    },
+    {
+      "type": "icon",
+      "x": 0.44,
+      "y": 0.42,
+      "w": 0.12,
+      "h": 0.12,
+      "iconName": "play",
+      "color": "#09090B"
+    },
+    {
+      "type": "icon",
+      "x": 0.7,
+      "y": 0.39,
+      "w": 0.18,
+      "h": 0.18,
+      "iconName": "next",
+      "color": "#FAFAFA"
+    },
+    {
+      "type": "dots",
+      "x": 0.1,
+      "y": 0.68,
+      "w": 0.8,
+      "h": 0.24,
+      "color": "#FACC15",
+      "track": "#27272A",
+      "value": "vol_media_progress",
+      "cols": 10,
+      "rows": 3
+    }
+  ],
+  "tapLeft": "media_prev",
+  "tapRight": "media_next"
+}

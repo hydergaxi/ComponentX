@@ -1,0 +1,151 @@
+{
+  "name": "Nothing Bento 4\u00d74",
+  "category": "Dashboard",
+  "recommendedSize": "4\u00d74",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#101114",
+      "#08090B"
+    ],
+    "angle": 180,
+    "radius": 0.14,
+    "stroke": "#28FFFFFF",
+    "strokeWidth": 1.4,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "fc",
+      "type": "flipclock",
+      "x": 0.06,
+      "y": 0.05,
+      "w": 0.56,
+      "h": 0.26,
+      "color": "#FFFFFF",
+      "track": "#1C1E24",
+      "stroke": "#08090B"
+    },
+    {
+      "id": "b_card",
+      "type": "rect",
+      "x": 0.66,
+      "y": 0.05,
+      "w": 0.28,
+      "h": 0.26,
+      "color": "#1C1E24",
+      "radius": 0.22
+    },
+    {
+      "id": "cell",
+      "type": "battery_glyph",
+      "value": "battery",
+      "x": 0.71,
+      "y": 0.08,
+      "w": 0.18,
+      "h": 0.12,
+      "color": "#FF3B30",
+      "stroke": "#FFFFFF",
+      "track": "#2C2F38"
+    },
+    {
+      "id": "bat_v",
+      "type": "text",
+      "text": "{battery}",
+      "x": 0.67,
+      "y": 0.22,
+      "w": 0.26,
+      "h": 0.07,
+      "size": 0.055,
+      "color": "#FFFFFF",
+      "font": "mono",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "ws_card",
+      "type": "rect",
+      "x": 0.06,
+      "y": 0.35,
+      "w": 0.88,
+      "h": 0.26,
+      "color": "#181A20",
+      "radius": 0.2
+    },
+    {
+      "id": "ws",
+      "type": "weekstrip",
+      "x": 0.08,
+      "y": 0.37,
+      "w": 0.84,
+      "h": 0.22,
+      "color": "#F3F4F6",
+      "stroke": "#FF3B30",
+      "track": "#9CA3AF"
+    },
+    {
+      "id": "sys_card",
+      "type": "rect",
+      "x": 0.06,
+      "y": 0.65,
+      "w": 0.88,
+      "h": 0.3,
+      "color": "#181A20",
+      "radius": 0.2
+    },
+    {
+      "id": "sto",
+      "type": "text",
+      "text": "STORAGE \u00b7 {storage_summary}",
+      "x": 0.1,
+      "y": 0.68,
+      "w": 0.8,
+      "h": 0.06,
+      "size": 0.044,
+      "color": "#E5E7EB",
+      "font": "mono",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "sto_b",
+      "type": "progress",
+      "value": "storage_progress",
+      "x": 0.1,
+      "y": 0.75,
+      "w": 0.8,
+      "h": 0.035,
+      "color": "#FF3B30",
+      "track": "#2C2F38"
+    },
+    {
+      "id": "ram",
+      "type": "text",
+      "text": "RAM \u00b7 {ram_summary}",
+      "x": 0.1,
+      "y": 0.81,
+      "w": 0.8,
+      "h": 0.06,
+      "size": 0.044,
+      "color": "#9CA3AF",
+      "font": "mono",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "ram_b",
+      "type": "progress",
+      "value": "ram_progress",
+      "x": 0.1,
+      "y": 0.88,
+      "w": 0.8,
+      "h": 0.035,
+      "color": "#38BDF8",
+      "track": "#2C2F38"
+    }
+  ]
+}

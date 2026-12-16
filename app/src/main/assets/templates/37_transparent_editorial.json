@@ -1,0 +1,65 @@
+{
+  "version": 2,
+  "name": "Floating Editorial",
+  "category": "Minimal",
+  "recommendedSize": "4\u00d72",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#000000",
+      "#000000"
+    ],
+    "angle": 315,
+    "radius": 0.16,
+    "opacity": 0.0,
+    "shape": "rounded",
+    "stroke": ""
+  },
+  "layers": [
+    {
+      "id": "day",
+      "type": "text",
+      "text": "{weekday}",
+      "x": 0.06,
+      "y": 0.12,
+      "w": 0.88,
+      "h": 0.15,
+      "color": "#E2E8F0",
+      "size": 0.11,
+      "font": "mono",
+      "align": "center",
+      "shadow": true,
+      "maxLines": 1
+    },
+    {
+      "id": "tm",
+      "type": "text",
+      "text": "{time}",
+      "x": 0.06,
+      "y": 0.28,
+      "w": 0.88,
+      "h": 0.44,
+      "color": "#FFFFFF",
+      "size": 0.4,
+      "font": "serif",
+      "align": "center",
+      "valign": "center",
+      "shadow": true,
+      "maxLines": 1
+    },
+    {
+      "id": "dt",
+      "type": "text",
+      "text": "{date}  \u00b7  {weather_temp}  \u00b7  {battery}",
+      "x": 0.06,
+      "y": 0.75,
+      "w": 0.88,
+      "h": 0.14,
+      "color": "#CBD5E1",
+      "size": 0.095,
+      "align": "center",
+      "shadow": true,
+      "maxLines": 1
+    }
+  ]
+}

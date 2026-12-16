@@ -1,0 +1,87 @@
+{
+  "name": "World Clock Duo",
+  "category": "Clock",
+  "recommendedSize": "4\u00d72",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#121826",
+      "#0B0F19"
+    ],
+    "angle": 135,
+    "radius": 0.22,
+    "stroke": "#26FFFFFF",
+    "strokeWidth": 1.3,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "c1",
+      "type": "text",
+      "text": "{world_1_city}",
+      "x": 0.07,
+      "y": 0.16,
+      "w": 0.4,
+      "h": 0.18,
+      "size": 0.13,
+      "color": "#93C5FD",
+      "font": "sans",
+      "bold": true,
+      "uppercase": true,
+      "valign": "center"
+    },
+    {
+      "id": "t1",
+      "type": "text",
+      "text": "{world_1_time}",
+      "x": 0.07,
+      "y": 0.38,
+      "w": 0.4,
+      "h": 0.42,
+      "size": 0.34,
+      "color": "#FFFFFF",
+      "font": "mono",
+      "bold": true,
+      "valign": "center"
+    },
+    {
+      "id": "div",
+      "type": "rect",
+      "x": 0.495,
+      "y": 0.18,
+      "w": 0.01,
+      "h": 0.64,
+      "color": "#26FFFFFF",
+      "radius": 0.5
+    },
+    {
+      "id": "c2",
+      "type": "text",
+      "text": "{world_2_city}",
+      "x": 0.54,
+      "y": 0.16,
+      "w": 0.4,
+      "h": 0.18,
+      "size": 0.13,
+      "color": "#FDBA74",
+      "font": "sans",
+      "bold": true,
+      "uppercase": true,
+      "valign": "center"
+    },
+    {
+      "id": "t2",
+      "type": "text",
+      "text": "{world_2_time}",
+      "x": 0.54,
+      "y": 0.38,
+      "w": 0.4,
+      "h": 0.42,
+      "size": 0.34,
+      "color": "#FFFFFF",
+      "font": "mono",
+      "bold": true,
+      "valign": "center"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Glass Media Pill",
+  "category": "Glass",
+  "recommendedSize": "4\u00d71",
+  "tap": "media_play_pause",
+  "tapLeft": "media_play_pause",
+  "tapRight": "media_next",
+  "bg": {
+    "colors": [
+      "#24314A",
+      "#161E31"
+    ],
+    "angle": 135,
+    "radius": 0.49,
+    "stroke": "#55FFFFFF",
+    "strokeWidth": 1.5,
+    "opacity": 0.76,
+    "glass": true,
+    "shape": "pill"
+  },
+  "layers": [
+    {
+      "id": "play_c",
+      "type": "circle",
+      "x": 0.04,
+      "y": 0.16,
+      "w": 0.15,
+      "h": 0.68,
+      "color": "#38BDF8"
+    },
+    {
+      "id": "play_i",
+      "type": "icon",
+      "iconName": "play",
+      "x": 0.075,
+      "y": 0.28,
+      "w": 0.08,
+      "h": 0.44,
+      "color": "#0F172A"
+    },
+    {
+      "id": "wave",
+      "type": "waveform",
+      "value": "vol_media_progress",
+      "x": 0.22,
+      "y": 0.24,
+      "w": 0.54,
+      "h": 0.52,
+      "color": "#E0F2FE",
+      "track": "#44FFFFFF",
+      "cols": 14
+    },
+    {
+      "id": "nxt_i",
+      "type": "icon",
+      "iconName": "next",
+      "x": 0.82,
+      "y": 0.26,
+      "w": 0.1,
+      "h": 0.48,
+      "color": "#FFFFFF"
+    }
+  ]
+}

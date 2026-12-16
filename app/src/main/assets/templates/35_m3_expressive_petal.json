@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "name": "Expressive Petal",
+  "category": "Minimal",
+  "recommendedSize": "2\u00d72",
+  "materialYou": true,
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "@dynamic_bg",
+      "@dynamic_bg2"
+    ],
+    "angle": 315,
+    "radius": 0.24,
+    "opacity": 1.0,
+    "shape": "scallop",
+    "stroke": "@dynamic_stroke",
+    "strokeWidth": 1.6
+  },
+  "layers": [
+    {
+      "id": "clk",
+      "type": "clock",
+      "x": 0.14,
+      "y": 0.14,
+      "w": 0.72,
+      "h": 0.72,
+      "color": "@dynamic_text",
+      "stroke": "@dynamic_accent",
+      "track": "#38FFFFFF"
+    }
+  ]
+}

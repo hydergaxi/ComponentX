@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "name": "Purple Airplane",
+  "category": "System",
+  "recommendedSize": "2×1",
+  "tap": "open_airplane",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#FAF5FF"
+    ],
+    "radius": 0.26,
+    "stroke": "#E9D5FF",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "icon",
+      "x": 0.12,
+      "y": 0.22,
+      "w": 0.24,
+      "h": 0.56,
+      "iconName": "airplane",
+      "color": "#7C3AED"
+    },
+    {
+      "type": "text",
+      "x": 0.42,
+      "y": 0.18,
+      "w": 0.5,
+      "h": 0.36,
+      "text": "Aeroplane",
+      "color": "#1E1B4B",
+      "size": 0.22,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 0.42,
+      "y": 0.56,
+      "w": 0.5,
+      "h": 0.24,
+      "text": "Settings",
+      "color": "#7C3AED",
+      "size": 0.15,
+      "bold": true
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Sage Week Calendar",
+  "category": "Material You",
+  "recommendedSize": "4\u00d72",
+  "tap": "open_calendar",
+  "bg": {
+    "colors": [
+      "#142A1D",
+      "#0C1B12"
+    ],
+    "angle": 145,
+    "radius": 0.22,
+    "stroke": "#3B6E4C",
+    "strokeWidth": 1.5,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "mon",
+      "type": "text",
+      "text": "{month}",
+      "x": 0.07,
+      "y": 0.1,
+      "w": 0.6,
+      "h": 0.2,
+      "size": 0.13,
+      "color": "#DCFCE7",
+      "font": "sans",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "day",
+      "type": "text",
+      "text": "{weekday_short}",
+      "x": 0.7,
+      "y": 0.1,
+      "w": 0.23,
+      "h": 0.2,
+      "size": 0.12,
+      "color": "#4ADE80",
+      "font": "mono",
+      "bold": true,
+      "align": "end",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "ws",
+      "type": "weekstrip",
+      "x": 0.06,
+      "y": 0.36,
+      "w": 0.88,
+      "h": 0.54,
+      "color": "#ECFDF5",
+      "stroke": "#4ADE80",
+      "track": "#6EE7B7"
+    }
+  ]
+}

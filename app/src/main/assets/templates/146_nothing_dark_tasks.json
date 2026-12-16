@@ -1,0 +1,79 @@
+{
+  "version": 2,
+  "name": "Nothing Tasks Card",
+  "category": "Nothing",
+  "recommendedSize": "2×2",
+  "tap": "toggle_todo",
+  "bg": {
+    "colors": [
+      "#141416",
+      "#0D0D0F"
+    ],
+    "radius": 0.22,
+    "stroke": "#2A2A2E",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.1,
+      "w": 0.62,
+      "h": 0.15,
+      "text": "My Tasks",
+      "color": "#FFFFFF",
+      "size": 0.105,
+      "bold": true
+    },
+    {
+      "type": "circle",
+      "x": 0.74,
+      "y": 0.08,
+      "w": 0.18,
+      "h": 0.18,
+      "color": "#D71921"
+    },
+    {
+      "type": "icon",
+      "x": 0.78,
+      "y": 0.12,
+      "w": 0.1,
+      "h": 0.1,
+      "iconName": "plus",
+      "color": "#FFFFFF"
+    },
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.32,
+      "w": 0.82,
+      "h": 0.16,
+      "text": "{todo_1}",
+      "color": "#FAFAFA",
+      "size": 0.084,
+      "maxLines": 1
+    },
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.52,
+      "w": 0.82,
+      "h": 0.16,
+      "text": "{todo_2}",
+      "color": "#A1A1AA",
+      "size": 0.082,
+      "maxLines": 1
+    },
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.72,
+      "w": 0.82,
+      "h": 0.16,
+      "text": "{todo_3}",
+      "color": "#71717A",
+      "size": 0.08,
+      "maxLines": 1
+    }
+  ]
+}

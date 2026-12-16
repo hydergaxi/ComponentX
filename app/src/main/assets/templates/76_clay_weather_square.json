@@ -1,0 +1,76 @@
+{
+  "name": "Clay Weather Card",
+  "category": "Clay",
+  "recommendedSize": "2\u00d72",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#EFF6FF",
+      "#DBEAFE"
+    ],
+    "angle": 145,
+    "radius": 0.26,
+    "stroke": "#FFFFFF",
+    "strokeWidth": 2.2,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "ico",
+      "type": "icon",
+      "iconName": "sun",
+      "x": 0.34,
+      "y": 0.1,
+      "w": 0.32,
+      "h": 0.26,
+      "color": "#F59E0B"
+    },
+    {
+      "id": "temp",
+      "type": "text",
+      "text": "{weather_temp}",
+      "x": 0.12,
+      "y": 0.38,
+      "w": 0.76,
+      "h": 0.26,
+      "size": 0.24,
+      "color": "#1E3A8A",
+      "font": "sans",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "cond",
+      "type": "text",
+      "text": "{weather_cond}",
+      "x": 0.12,
+      "y": 0.66,
+      "w": 0.76,
+      "h": 0.12,
+      "size": 0.095,
+      "color": "#2563EB",
+      "font": "sans",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "city",
+      "type": "text",
+      "text": "{weather_city}",
+      "x": 0.12,
+      "y": 0.79,
+      "w": 0.76,
+      "h": 0.11,
+      "size": 0.085,
+      "color": "#64748B",
+      "font": "mono",
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

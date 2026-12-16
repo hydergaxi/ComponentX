@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "name": "Nothing Dark Dial",
+  "category": "Nothing",
+  "recommendedSize": "2×2",
+  "tap": "open_alarm",
+  "bg": {
+    "colors": [
+      "#141416",
+      "#0D0D0F"
+    ],
+    "shape": "circle",
+    "stroke": "#2A2A2E",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "clock",
+      "x": 0.05,
+      "y": 0.05,
+      "w": 0.9,
+      "h": 0.9,
+      "font": "nothing",
+      "color": "#FFFFFF",
+      "track": "#52525B",
+      "stroke": "#D71921"
+    }
+  ]
+}

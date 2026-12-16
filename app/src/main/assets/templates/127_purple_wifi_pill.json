@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "name": "Purple Wi-Fi Pill",
+  "category": "System",
+  "recommendedSize": "2×1",
+  "tap": "open_wifi",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#FAF5FF"
+    ],
+    "radius": 0.26,
+    "stroke": "#E9D5FF",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "icon",
+      "x": 0.12,
+      "y": 0.22,
+      "w": 0.24,
+      "h": 0.56,
+      "iconName": "wifi",
+      "color": "#7C3AED"
+    },
+    {
+      "type": "text",
+      "x": 0.42,
+      "y": 0.18,
+      "w": 0.5,
+      "h": 0.36,
+      "text": "Wi-Fi",
+      "color": "#1E1B4B",
+      "size": 0.24,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 0.42,
+      "y": 0.56,
+      "w": 0.5,
+      "h": 0.24,
+      "text": "Network",
+      "color": "#7C3AED",
+      "size": 0.15,
+      "bold": true
+    }
+  ]
+}

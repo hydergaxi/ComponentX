@@ -1,0 +1,47 @@
+{
+  "name": "Big Bold Digital",
+  "category": "Clock",
+  "tap": "refresh",
+  "bg": {
+    "colors": [
+      "#000000",
+      "#111118"
+    ],
+    "angle": 180,
+    "radius": 0.16,
+    "stroke": "#22FFFFFF"
+  },
+  "layers": [
+    {
+      "id": "time",
+      "type": "text",
+      "text": "{time}",
+      "x": 0.06,
+      "y": 0.12,
+      "w": 0.88,
+      "h": 0.58,
+      "color": "#FFFFFF",
+      "size": 0.54,
+      "font": "condensed",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "dt",
+      "type": "text",
+      "text": "{weekday}  \u00b7  {day} {month_short}",
+      "x": 0.06,
+      "y": 0.74,
+      "w": 0.88,
+      "h": 0.16,
+      "color": "#F5C451",
+      "size": 0.095,
+      "font": "mono",
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

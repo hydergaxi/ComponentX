@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "name": "Blue Torch Pill",
+  "category": "System",
+  "recommendedSize": "2×1",
+  "tap": "toggle_torch",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#F8FAFC"
+    ],
+    "radius": 0.28,
+    "stroke": "#E2E8F0",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "icon",
+      "x": 0.12,
+      "y": 0.22,
+      "w": 0.24,
+      "h": 0.56,
+      "iconName": "torch",
+      "color": "#2563EB"
+    },
+    {
+      "type": "text",
+      "x": 0.42,
+      "y": 0.18,
+      "w": 0.5,
+      "h": 0.36,
+      "text": "Torch",
+      "color": "#0F172A",
+      "size": 0.24,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 0.42,
+      "y": 0.56,
+      "w": 0.5,
+      "h": 0.26,
+      "text": "{torch_status}",
+      "color": "#2563EB",
+      "size": 0.16,
+      "bold": true
+    }
+  ]
+}

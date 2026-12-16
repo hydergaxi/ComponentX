@@ -1,0 +1,68 @@
+{
+  "name": "Day Progress",
+  "category": "Clock",
+  "tap": "refresh",
+  "bg": {
+    "colors": [
+      "#10141F",
+      "#1B2336"
+    ],
+    "angle": 315,
+    "radius": 0.16,
+    "stroke": "#3360A5FA"
+  },
+  "layers": [
+    {
+      "id": "lbl",
+      "type": "text",
+      "text": "DAY PROGRESS",
+      "x": 0.08,
+      "y": 0.12,
+      "w": 0.46,
+      "h": 0.14,
+      "color": "#60A5FA",
+      "size": 0.085,
+      "font": "mono",
+      "bold": true,
+      "maxLines": 1
+    },
+    {
+      "id": "dt",
+      "type": "text",
+      "text": "{date}",
+      "x": 0.56,
+      "y": 0.12,
+      "w": 0.36,
+      "h": 0.14,
+      "color": "#94A3B8",
+      "size": 0.085,
+      "align": "end",
+      "maxLines": 1
+    },
+    {
+      "id": "time",
+      "type": "text",
+      "text": "{time12} {ampm}",
+      "x": 0.08,
+      "y": 0.3,
+      "w": 0.84,
+      "h": 0.36,
+      "color": "#FFFFFF",
+      "size": 0.32,
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "bar",
+      "type": "progress",
+      "value": "day_progress",
+      "x": 0.08,
+      "y": 0.74,
+      "w": 0.84,
+      "h": 0.11,
+      "color": "#60A5FA",
+      "track": "#22FFFFFF"
+    }
+  ]
+}

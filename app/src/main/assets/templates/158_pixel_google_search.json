@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "name": "Pixel Search Bar",
+  "category": "Material You",
+  "recommendedSize": "4×1",
+  "tap": "open_search",
+  "bg": {
+    "colors": [
+      "#F3F6FC",
+      "#E8EEF8"
+    ],
+    "shape": "pill",
+    "stroke": "#D0DCF0",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "icon",
+      "x": 0.05,
+      "y": 0.2,
+      "w": 0.1,
+      "h": 0.6,
+      "iconName": "google_g",
+      "color": "#4285F4"
+    },
+    {
+      "type": "text",
+      "x": 0.17,
+      "y": 0.24,
+      "w": 0.55,
+      "h": 0.52,
+      "text": "Search Google...",
+      "color": "#444746",
+      "size": 0.26,
+      "valign": "center"
+    },
+    {
+      "type": "icon",
+      "x": 0.76,
+      "y": 0.22,
+      "w": 0.09,
+      "h": 0.56,
+      "iconName": "mic",
+      "color": "#4285F4"
+    },
+    {
+      "type": "icon",
+      "x": 0.87,
+      "y": 0.22,
+      "w": 0.09,
+      "h": 0.56,
+      "iconName": "lens",
+      "color": "#EA4335"
+    }
+  ]
+}

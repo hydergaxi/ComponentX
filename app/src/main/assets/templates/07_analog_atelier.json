@@ -1,0 +1,66 @@
+{
+  "name": "Analog Atelier",
+  "category": "Clock",
+  "tap": "refresh",
+  "recommendedSize": "4\u00d72",
+  "bg": {
+    "colors": [
+      "#0F101A",
+      "#1C1E30"
+    ],
+    "angle": 180,
+    "radius": 0.18,
+    "stroke": "#33F5C451"
+  },
+  "layers": [
+    {
+      "id": "clk",
+      "type": "clock",
+      "x": 0.08,
+      "y": 0.12,
+      "w": 0.46,
+      "h": 0.76,
+      "color": "#FFFFFF",
+      "stroke": "#F5C451",
+      "track": "#44FFFFFF"
+    },
+    {
+      "id": "wd",
+      "type": "text",
+      "text": "{weekday_short}",
+      "x": 0.58,
+      "y": 0.22,
+      "w": 0.34,
+      "h": 0.14,
+      "color": "#F5C451",
+      "size": 0.1,
+      "bold": true,
+      "maxLines": 1
+    },
+    {
+      "id": "t",
+      "type": "text",
+      "text": "{time}",
+      "x": 0.58,
+      "y": 0.38,
+      "w": 0.34,
+      "h": 0.26,
+      "color": "#FFFFFF",
+      "size": 0.22,
+      "font": "light",
+      "maxLines": 1
+    },
+    {
+      "id": "d",
+      "type": "text",
+      "text": "{date}",
+      "x": 0.58,
+      "y": 0.66,
+      "w": 0.34,
+      "h": 0.14,
+      "color": "#9B9BB4",
+      "size": 0.085,
+      "maxLines": 1
+    }
+  ]
+}

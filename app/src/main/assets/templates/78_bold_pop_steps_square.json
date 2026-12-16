@@ -1,0 +1,63 @@
+{
+  "name": "Bold Lime Steps",
+  "category": "Bold",
+  "recommendedSize": "2\u00d72",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#D9F99D",
+      "#BEF264"
+    ],
+    "angle": 145,
+    "radius": 0.24,
+    "stroke": "#1A2E05",
+    "strokeWidth": 2.2,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "ring",
+      "type": "ring",
+      "value": "steps_progress",
+      "x": 0.14,
+      "y": 0.1,
+      "w": 0.72,
+      "h": 0.68,
+      "color": "#1A2E05",
+      "track": "#9CD33B",
+      "strokeWidth": 12
+    },
+    {
+      "id": "val",
+      "type": "text",
+      "text": "{steps}",
+      "x": 0.24,
+      "y": 0.34,
+      "w": 0.52,
+      "h": 0.2,
+      "size": 0.16,
+      "color": "#1A2E05",
+      "font": "sans",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "lbl",
+      "type": "text",
+      "text": "STEPS TODAY",
+      "x": 0.14,
+      "y": 0.8,
+      "w": 0.72,
+      "h": 0.12,
+      "size": 0.09,
+      "color": "#1A2E05",
+      "font": "mono",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

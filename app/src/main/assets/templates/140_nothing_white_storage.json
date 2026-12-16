@@ -1,0 +1,69 @@
+{
+  "version": 2,
+  "name": "Nothing Storage Bar",
+  "category": "Nothing",
+  "recommendedSize": "4×2",
+  "tap": "open_storage",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#F5F5F7"
+    ],
+    "radius": 0.18,
+    "stroke": "#E5E5EA",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "circle",
+      "x": 0.06,
+      "y": 0.16,
+      "w": 0.28,
+      "h": 0.68,
+      "color": "#111114"
+    },
+    {
+      "type": "icon",
+      "x": 0.13,
+      "y": 0.3,
+      "w": 0.14,
+      "h": 0.4,
+      "iconName": "smartphone",
+      "color": "#FFFFFF"
+    },
+    {
+      "type": "text",
+      "x": 0.4,
+      "y": 0.18,
+      "w": 0.54,
+      "h": 0.18,
+      "text": "Storage",
+      "color": "#111114",
+      "size": 0.12,
+      "bold": true
+    },
+    {
+      "type": "progress",
+      "x": 0.4,
+      "y": 0.46,
+      "w": 0.52,
+      "h": 0.1,
+      "color": "#D71921",
+      "track": "#E4E4E7",
+      "value": "storage_progress",
+      "radius": 0.5
+    },
+    {
+      "type": "text",
+      "x": 0.4,
+      "y": 0.66,
+      "w": 0.54,
+      "h": 0.16,
+      "text": "{storage_used} / {storage_total}",
+      "color": "#52525B",
+      "size": 0.092,
+      "font": "mono",
+      "bold": true
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "name": "Cyan Hotspot",
+  "category": "System",
+  "recommendedSize": "2×2",
+  "tap": "open_wifi",
+  "bg": {
+    "colors": [
+      "#0B0D12",
+      "#11151E"
+    ],
+    "radius": 0.22,
+    "stroke": "#1E293B",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "icon",
+      "x": 0.28,
+      "y": 0.18,
+      "w": 0.44,
+      "h": 0.44,
+      "iconName": "hotspot",
+      "color": "#00B4FF"
+    },
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.7,
+      "w": 0.8,
+      "h": 0.16,
+      "text": "Hotspot",
+      "color": "#F8FAFC",
+      "size": 0.11,
+      "bold": true,
+      "align": "center"
+    }
+  ]
+}

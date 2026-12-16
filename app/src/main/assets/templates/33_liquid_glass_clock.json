@@ -1,0 +1,102 @@
+{
+  "version": 2,
+  "name": "Liquid Glass Time",
+  "category": "Glass",
+  "recommendedSize": "4\u00d72",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#D91E2A3A",
+      "#B8121A26"
+    ],
+    "angle": 315,
+    "radius": 0.24,
+    "opacity": 0.74,
+    "glass": true,
+    "shape": "squircle",
+    "stroke": "#66FFFFFF",
+    "strokeWidth": 1.6
+  },
+  "layers": [
+    {
+      "id": "city",
+      "type": "text",
+      "text": "{weather_city}  \u00b7  {weather_cond}",
+      "x": 0.07,
+      "y": 0.12,
+      "w": 0.56,
+      "h": 0.14,
+      "color": "#CCFFFFFF",
+      "size": 0.095,
+      "maxLines": 1
+    },
+    {
+      "id": "wx",
+      "type": "text",
+      "text": "{weather_temp}",
+      "x": 0.68,
+      "y": 0.11,
+      "w": 0.25,
+      "h": 0.18,
+      "color": "#FFFFFF",
+      "size": 0.15,
+      "bold": true,
+      "align": "end",
+      "maxLines": 1
+    },
+    {
+      "id": "time",
+      "type": "text",
+      "text": "{time}",
+      "x": 0.07,
+      "y": 0.3,
+      "w": 0.62,
+      "h": 0.42,
+      "color": "#FFFFFF",
+      "size": 0.36,
+      "font": "light",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "ring",
+      "type": "ring",
+      "value": "battery",
+      "x": 0.72,
+      "y": 0.34,
+      "w": 0.21,
+      "h": 0.48,
+      "color": "#64D2FF",
+      "track": "#30FFFFFF",
+      "strokeWidth": 13.0
+    },
+    {
+      "id": "bat",
+      "type": "text",
+      "text": "{battery}",
+      "x": 0.73,
+      "y": 0.47,
+      "w": 0.19,
+      "h": 0.22,
+      "color": "#FFFFFF",
+      "size": 0.1,
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "dt",
+      "type": "text",
+      "text": "{weekday}  \u00b7  {day} {month_short}",
+      "x": 0.07,
+      "y": 0.76,
+      "w": 0.62,
+      "h": 0.13,
+      "color": "#B8FFFFFF",
+      "size": 0.09,
+      "font": "mono",
+      "maxLines": 1
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Laser Countdown",
+  "category": "Neon",
+  "tap": "refresh",
+  "bg": {
+    "colors": [
+      "#070A12",
+      "#121B2E"
+    ],
+    "angle": 315,
+    "radius": 0.14,
+    "stroke": "#7738BDF8"
+  },
+  "layers": [
+    {
+      "id": "t",
+      "type": "text",
+      "text": "{countdown_title}",
+      "x": 0.08,
+      "y": 0.12,
+      "w": 0.84,
+      "h": 0.16,
+      "color": "#38BDF8",
+      "size": 0.1,
+      "font": "mono",
+      "bold": true,
+      "uppercase": true,
+      "maxLines": 1
+    },
+    {
+      "id": "d",
+      "type": "text",
+      "text": "{countdown_label}",
+      "x": 0.08,
+      "y": 0.32,
+      "w": 0.84,
+      "h": 0.34,
+      "color": "#FFFFFF",
+      "size": 0.28,
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "p",
+      "type": "progress",
+      "value": "countdown_progress",
+      "x": 0.08,
+      "y": 0.74,
+      "w": 0.84,
+      "h": 0.1,
+      "color": "#38BDF8",
+      "track": "#2238BDF8"
+    }
+  ]
+}

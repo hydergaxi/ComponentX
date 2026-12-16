@@ -1,0 +1,60 @@
+{
+  "name": "Stoic Gold",
+  "category": "Stoic",
+  "tap": "next_quote",
+  "tapLeft": "prev_quote",
+  "tapRight": "next_quote",
+  "description": "Tap left for previous quote, right for next.",
+  "bg": {
+    "colors": [
+      "#1B1B3A",
+      "#5B2E7A"
+    ],
+    "angle": 315,
+    "radius": 0.14,
+    "stroke": "#44F5C451"
+  },
+  "layers": [
+    {
+      "id": "qmark",
+      "type": "text",
+      "text": "\u201c",
+      "x": 0.07,
+      "y": 0.06,
+      "w": 0.14,
+      "h": 0.2,
+      "color": "#F5C451",
+      "size": 0.28,
+      "font": "serif"
+    },
+    {
+      "id": "quote",
+      "type": "text",
+      "text": "{quote}",
+      "x": 0.07,
+      "y": 0.27,
+      "w": 0.86,
+      "h": 0.47,
+      "color": "#FFFFFF",
+      "size": 0.13,
+      "font": "serif",
+      "italic": true,
+      "valign": "center",
+      "maxLines": 4
+    },
+    {
+      "id": "author",
+      "type": "text",
+      "text": "\u2014 {author}  \u00b7  {source}",
+      "x": 0.07,
+      "y": 0.78,
+      "w": 0.86,
+      "h": 0.13,
+      "color": "#F5C451",
+      "size": 0.078,
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

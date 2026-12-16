@@ -1,0 +1,77 @@
+{
+  "name": "Paper Tear-Off",
+  "category": "Calendar",
+  "recommendedSize": "2\u00d72",
+  "tap": "open_calendar",
+  "bg": {
+    "colors": [
+      "#FAF6EE",
+      "#EFE8DA"
+    ],
+    "angle": 180,
+    "radius": 0.22,
+    "stroke": "#D6CFC0",
+    "strokeWidth": 1.6,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "top",
+      "type": "rect",
+      "x": 0.0,
+      "y": 0.0,
+      "w": 1.0,
+      "h": 0.28,
+      "color": "#DC2626",
+      "radius": 0.0
+    },
+    {
+      "id": "mon",
+      "type": "text",
+      "text": "{month_short} {year}",
+      "x": 0.1,
+      "y": 0.06,
+      "w": 0.8,
+      "h": 0.16,
+      "size": 0.11,
+      "color": "#FFFFFF",
+      "font": "mono",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "day",
+      "type": "text",
+      "text": "{day}",
+      "x": 0.12,
+      "y": 0.34,
+      "w": 0.76,
+      "h": 0.42,
+      "size": 0.38,
+      "color": "#1C1917",
+      "font": "serif",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "wk",
+      "type": "text",
+      "text": "{weekday}",
+      "x": 0.12,
+      "y": 0.78,
+      "w": 0.76,
+      "h": 0.14,
+      "size": 0.095,
+      "color": "#57534E",
+      "font": "serif",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

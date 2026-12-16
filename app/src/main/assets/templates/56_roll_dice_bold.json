@@ -1,0 +1,61 @@
+{
+  "name": "Roll a Die",
+  "category": "Fun",
+  "recommendedSize": "2\u00d72",
+  "tap": "roll_dice",
+  "bg": {
+    "colors": [
+      "#EDE9FE",
+      "#DDD6FE"
+    ],
+    "angle": 145,
+    "radius": 0.24,
+    "stroke": "#C4B5FD",
+    "strokeWidth": 1.8,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "hdr",
+      "type": "text",
+      "text": "ROLL DICE",
+      "x": 0.12,
+      "y": 0.08,
+      "w": 0.76,
+      "h": 0.12,
+      "size": 0.085,
+      "color": "#4C1D95",
+      "font": "mono",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "die",
+      "type": "dice",
+      "x": 0.22,
+      "y": 0.23,
+      "w": 0.56,
+      "h": 0.54,
+      "color": "#5B21B6",
+      "stroke": "#FFFFFF"
+    },
+    {
+      "id": "tap",
+      "type": "text",
+      "text": "TAP TO ROLL",
+      "x": 0.14,
+      "y": 0.81,
+      "w": 0.72,
+      "h": 0.11,
+      "size": 0.072,
+      "color": "#5B21B6",
+      "font": "mono",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

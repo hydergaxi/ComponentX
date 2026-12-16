@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "name": "Ocean Compass",
+  "category": "Material You",
+  "recommendedSize": "2×2",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#1E3A8A",
+      "#172554"
+    ],
+    "shape": "circle",
+    "stroke": "#3B82F6",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "compass",
+      "x": 0.05,
+      "y": 0.05,
+      "w": 0.9,
+      "h": 0.9,
+      "font": "needle",
+      "color": "#E0F2FE",
+      "track": "#60A5FA",
+      "stroke": "#38BDF8"
+    }
+  ]
+}

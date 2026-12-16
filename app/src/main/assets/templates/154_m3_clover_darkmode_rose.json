@@ -1,0 +1,39 @@
+{
+  "version": 2,
+  "name": "Rose Clover Theme",
+  "category": "Material You",
+  "recommendedSize": "2×2",
+  "tap": "open_display",
+  "bg": {
+    "colors": [
+      "#FCE7F3",
+      "#FBCFE8"
+    ],
+    "shape": "clover",
+    "stroke": "#F472B6",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "icon",
+      "x": 0.34,
+      "y": 0.24,
+      "w": 0.32,
+      "h": 0.32,
+      "iconName": "dark_mode",
+      "color": "#831843"
+    },
+    {
+      "type": "text",
+      "x": 0.14,
+      "y": 0.6,
+      "w": 0.72,
+      "h": 0.16,
+      "text": "Display",
+      "color": "#831843",
+      "size": 0.1,
+      "bold": true,
+      "align": "center"
+    }
+  ]
+}

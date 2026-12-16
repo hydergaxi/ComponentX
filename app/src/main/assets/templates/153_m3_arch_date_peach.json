@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "name": "Peach Arch Date",
+  "category": "Material You",
+  "recommendedSize": "2×2",
+  "tap": "open_calendar",
+  "bg": {
+    "colors": [
+      "#FFE5D9",
+      "#FFD7BA"
+    ],
+    "shape": "arch",
+    "stroke": "#F4A261",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.18,
+      "w": 0.8,
+      "h": 0.16,
+      "text": "{month_short}",
+      "color": "#9C4221",
+      "size": 0.12,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.36,
+      "w": 0.8,
+      "h": 0.4,
+      "text": "{day}",
+      "color": "#4A1C0A",
+      "size": 0.36,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.78,
+      "w": 0.8,
+      "h": 0.12,
+      "text": "{weekday_short}",
+      "color": "#9C4221",
+      "size": 0.088,
+      "bold": true,
+      "uppercase": true,
+      "align": "center"
+    }
+  ]
+}

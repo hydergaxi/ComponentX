@@ -1,0 +1,49 @@
+{
+  "version": 2,
+  "name": "Cyan Auto-Rotate",
+  "category": "System",
+  "recommendedSize": "2×1",
+  "tap": "open_display",
+  "bg": {
+    "colors": [
+      "#0B0D12",
+      "#11151E"
+    ],
+    "radius": 0.28,
+    "stroke": "#1E293B",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "icon",
+      "x": 0.12,
+      "y": 0.22,
+      "w": 0.24,
+      "h": 0.56,
+      "iconName": "rotate",
+      "color": "#00B4FF"
+    },
+    {
+      "type": "text",
+      "x": 0.4,
+      "y": 0.2,
+      "w": 0.54,
+      "h": 0.34,
+      "text": "Rotate",
+      "color": "#F8FAFC",
+      "size": 0.22,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 0.4,
+      "y": 0.56,
+      "w": 0.54,
+      "h": 0.24,
+      "text": "Display",
+      "color": "#00B4FF",
+      "size": 0.15,
+      "bold": true
+    }
+  ]
+}

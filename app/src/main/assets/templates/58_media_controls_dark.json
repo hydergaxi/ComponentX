@@ -1,0 +1,114 @@
+{
+  "name": "Media Controls",
+  "category": "Media",
+  "recommendedSize": "4\u00d72",
+  "tap": "media_play_pause",
+  "tapLeft": "media_prev",
+  "tapRight": "media_play_pause",
+  "bg": {
+    "colors": [
+      "#141518",
+      "#0A0B0E"
+    ],
+    "angle": 135,
+    "radius": 0.22,
+    "stroke": "#26FFFFFF",
+    "strokeWidth": 1.3,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "ico",
+      "type": "icon",
+      "iconName": "music",
+      "x": 0.07,
+      "y": 0.12,
+      "w": 0.07,
+      "h": 0.16,
+      "color": "#FF3B30"
+    },
+    {
+      "id": "hdr",
+      "type": "text",
+      "text": "MEDIA PLAYER",
+      "x": 0.16,
+      "y": 0.11,
+      "w": 0.48,
+      "h": 0.18,
+      "size": 0.105,
+      "color": "#E5E7EB",
+      "font": "mono",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "vol",
+      "type": "text",
+      "text": "VOL {vol_media}",
+      "x": 0.68,
+      "y": 0.11,
+      "w": 0.25,
+      "h": 0.18,
+      "size": 0.1,
+      "color": "#FF3B30",
+      "font": "mono",
+      "bold": true,
+      "align": "end",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "wave",
+      "type": "waveform",
+      "value": "vol_media_progress",
+      "x": 0.07,
+      "y": 0.34,
+      "w": 0.86,
+      "h": 0.18,
+      "color": "#FF3B30",
+      "track": "#2A2D35",
+      "cols": 16
+    },
+    {
+      "id": "prev_bg",
+      "type": "rect",
+      "x": 0.07,
+      "y": 0.58,
+      "w": 0.24,
+      "h": 0.3,
+      "color": "#23252B",
+      "radius": 0.36
+    },
+    {
+      "id": "prev_i",
+      "type": "icon",
+      "iconName": "prev",
+      "x": 0.14,
+      "y": 0.64,
+      "w": 0.1,
+      "h": 0.18,
+      "color": "#FFFFFF"
+    },
+    {
+      "id": "play_bg",
+      "type": "rect",
+      "x": 0.35,
+      "y": 0.58,
+      "w": 0.58,
+      "h": 0.3,
+      "color": "#FF3B30",
+      "radius": 0.36
+    },
+    {
+      "id": "play_i",
+      "type": "icon",
+      "iconName": "play",
+      "x": 0.58,
+      "y": 0.64,
+      "w": 0.12,
+      "h": 0.18,
+      "color": "#FFFFFF"
+    }
+  ]
+}

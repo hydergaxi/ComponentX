@@ -1,0 +1,97 @@
+{
+  "name": "Material You Dynamic",
+  "category": "Minimal",
+  "tap": "refresh",
+  "materialYou": true,
+  "description": "Adapts automatically to your Android 12+ wallpaper palette.",
+  "bg": {
+    "colors": [
+      "@dynamic_bg",
+      "@dynamic_bg2"
+    ],
+    "angle": 315,
+    "radius": 0.18,
+    "stroke": "@dynamic_stroke"
+  },
+  "layers": [
+    {
+      "id": "pill",
+      "type": "rect",
+      "x": 0.07,
+      "y": 0.12,
+      "w": 0.3,
+      "h": 0.16,
+      "color": "@dynamic_accent",
+      "alpha": 0.22,
+      "radius": 0.5
+    },
+    {
+      "id": "wd",
+      "type": "text",
+      "text": "{weekday_short} {day}",
+      "x": 0.08,
+      "y": 0.13,
+      "w": 0.28,
+      "h": 0.14,
+      "color": "@dynamic_accent",
+      "size": 0.085,
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "time",
+      "type": "text",
+      "text": "{time}",
+      "x": 0.07,
+      "y": 0.32,
+      "w": 0.52,
+      "h": 0.42,
+      "color": "@dynamic_text",
+      "size": 0.36,
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "bat",
+      "type": "ring",
+      "value": "battery",
+      "x": 0.66,
+      "y": 0.2,
+      "w": 0.26,
+      "h": 0.56,
+      "color": "@dynamic_accent",
+      "track": "#33FFFFFF",
+      "strokeWidth": 14
+    },
+    {
+      "id": "bpct",
+      "type": "text",
+      "text": "{battery}",
+      "x": 0.68,
+      "y": 0.38,
+      "w": 0.22,
+      "h": 0.2,
+      "color": "@dynamic_text",
+      "size": 0.11,
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "ev",
+      "type": "text",
+      "text": "{todo_next}",
+      "x": 0.07,
+      "y": 0.78,
+      "w": 0.86,
+      "h": 0.13,
+      "color": "@dynamic_muted",
+      "size": 0.085,
+      "maxLines": 1
+    }
+  ]
+}

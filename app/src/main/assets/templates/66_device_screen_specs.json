@@ -1,0 +1,102 @@
+{
+  "name": "Device Specs",
+  "category": "System",
+  "recommendedSize": "2\u00d72",
+  "tap": "refresh",
+  "bg": {
+    "colors": [
+      "#F8F9FA",
+      "#EBEEF2"
+    ],
+    "angle": 145,
+    "radius": 0.24,
+    "stroke": "#D5DAE0",
+    "strokeWidth": 1.5,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "hdr",
+      "type": "text",
+      "text": "MY DEVICE",
+      "x": 0.1,
+      "y": 0.1,
+      "w": 0.8,
+      "h": 0.12,
+      "size": 0.085,
+      "color": "#E11D48",
+      "font": "mono",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "dev",
+      "type": "text",
+      "text": "{device_name}",
+      "x": 0.1,
+      "y": 0.24,
+      "w": 0.8,
+      "h": 0.16,
+      "size": 0.12,
+      "color": "#111827",
+      "font": "sans",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "os",
+      "type": "text",
+      "text": "{android_version}",
+      "x": 0.1,
+      "y": 0.42,
+      "w": 0.8,
+      "h": 0.13,
+      "size": 0.095,
+      "color": "#4B5563",
+      "font": "mono",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "div",
+      "type": "rect",
+      "x": 0.1,
+      "y": 0.58,
+      "w": 0.8,
+      "h": 0.01,
+      "color": "#D1D5DB",
+      "radius": 0.5
+    },
+    {
+      "id": "res",
+      "type": "text",
+      "text": "{screen_res}",
+      "x": 0.1,
+      "y": 0.64,
+      "w": 0.8,
+      "h": 0.13,
+      "size": 0.095,
+      "color": "#111827",
+      "font": "mono",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "up",
+      "type": "text",
+      "text": "UPTIME {uptime}",
+      "x": 0.1,
+      "y": 0.79,
+      "w": 0.8,
+      "h": 0.12,
+      "size": 0.085,
+      "color": "#6B7280",
+      "font": "mono",
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

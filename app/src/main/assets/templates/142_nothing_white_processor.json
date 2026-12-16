@@ -1,0 +1,63 @@
+{
+  "version": 2,
+  "name": "Nothing Processor",
+  "category": "Nothing",
+  "recommendedSize": "4×2",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#F5F5F7"
+    ],
+    "radius": 0.18,
+    "stroke": "#E5E5EA",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "icon",
+      "x": 0.06,
+      "y": 0.2,
+      "w": 0.24,
+      "h": 0.6,
+      "iconName": "cpu",
+      "color": "#111114"
+    },
+    {
+      "type": "text",
+      "x": 0.34,
+      "y": 0.16,
+      "w": 0.6,
+      "h": 0.18,
+      "text": "Processor & Device",
+      "color": "#71717A",
+      "size": 0.088,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 0.34,
+      "y": 0.38,
+      "w": 0.6,
+      "h": 0.22,
+      "text": "{device_name}",
+      "color": "#111114",
+      "size": 0.14,
+      "bold": true,
+      "maxLines": 1
+    },
+    {
+      "type": "text",
+      "x": 0.34,
+      "y": 0.64,
+      "w": 0.6,
+      "h": 0.16,
+      "text": "{android_version} · UP {uptime}",
+      "color": "#D71921",
+      "size": 0.088,
+      "font": "mono",
+      "bold": true,
+      "maxLines": 1
+    }
+  ]
+}

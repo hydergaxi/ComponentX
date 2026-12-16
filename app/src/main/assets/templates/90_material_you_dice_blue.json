@@ -1,0 +1,29 @@
+{
+  "name": "Sky Dice Roller",
+  "category": "Fun",
+  "recommendedSize": "2\u00d72",
+  "tap": "roll_dice",
+  "bg": {
+    "colors": [
+      "#DBEAFE",
+      "#BFDBFE"
+    ],
+    "angle": 145,
+    "radius": 0.26,
+    "stroke": "#93C5FD",
+    "strokeWidth": 1.8,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "die",
+      "type": "dice",
+      "x": 0.18,
+      "y": 0.18,
+      "w": 0.64,
+      "h": 0.64,
+      "color": "#1D4ED8",
+      "stroke": "#EFF6FF"
+    }
+  ]
+}

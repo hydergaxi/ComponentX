@@ -1,0 +1,79 @@
+{
+  "name": "Deep Space Orbit",
+  "category": "Anime",
+  "tap": "refresh",
+  "bg": {
+    "colors": [
+      "#050614",
+      "#12153D",
+      "#251B5A"
+    ],
+    "angle": 315,
+    "radius": 0.18,
+    "stroke": "#44818CF8"
+  },
+  "layers": [
+    {
+      "id": "orb1",
+      "type": "circle",
+      "x": 0.7,
+      "y": 0.1,
+      "w": 0.22,
+      "h": 0.44,
+      "color": "#818CF8",
+      "alpha": 0.25,
+      "stroke": "#88818CF8",
+      "strokeWidth": 2
+    },
+    {
+      "id": "ico",
+      "type": "icon",
+      "iconName": "moon",
+      "x": 0.75,
+      "y": 0.2,
+      "w": 0.12,
+      "h": 0.24,
+      "color": "#E0E7FF"
+    },
+    {
+      "id": "time",
+      "type": "text",
+      "text": "{time}",
+      "x": 0.08,
+      "y": 0.16,
+      "w": 0.6,
+      "h": 0.44,
+      "color": "#FFFFFF",
+      "size": 0.38,
+      "font": "light",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "dt",
+      "type": "text",
+      "text": "{weekday_short}  \u00b7  {day} {month_short}",
+      "x": 0.08,
+      "y": 0.64,
+      "w": 0.6,
+      "h": 0.14,
+      "color": "#A5B4FC",
+      "size": 0.095,
+      "bold": true,
+      "maxLines": 1
+    },
+    {
+      "id": "w",
+      "type": "text",
+      "text": "{weather_temp} {weather_cond}",
+      "x": 0.08,
+      "y": 0.8,
+      "w": 0.84,
+      "h": 0.12,
+      "color": "#818CF8",
+      "size": 0.08,
+      "font": "mono",
+      "maxLines": 1
+    }
+  ]
+}

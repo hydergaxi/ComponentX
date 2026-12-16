@@ -1,0 +1,72 @@
+{
+  "name": "Editorial Date",
+  "category": "Clock",
+  "tap": "refresh",
+  "bg": {
+    "colors": [
+      "#141422",
+      "#1F2038"
+    ],
+    "angle": 315,
+    "radius": 0.16,
+    "stroke": "#22FFFFFF"
+  },
+  "layers": [
+    {
+      "id": "wd",
+      "type": "text",
+      "text": "{weekday}",
+      "x": 0.08,
+      "y": 0.12,
+      "w": 0.84,
+      "h": 0.14,
+      "color": "#F5C451",
+      "size": 0.095,
+      "bold": true,
+      "maxLines": 1
+    },
+    {
+      "id": "day",
+      "type": "text",
+      "text": "{day}",
+      "x": 0.08,
+      "y": 0.26,
+      "w": 0.42,
+      "h": 0.54,
+      "color": "#FFFFFF",
+      "size": 0.5,
+      "font": "light",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "time",
+      "type": "text",
+      "text": "{time}",
+      "x": 0.5,
+      "y": 0.34,
+      "w": 0.42,
+      "h": 0.28,
+      "color": "#FFFFFF",
+      "size": 0.24,
+      "font": "mono",
+      "bold": true,
+      "align": "end",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "month",
+      "type": "text",
+      "text": "{month}",
+      "x": 0.5,
+      "y": 0.64,
+      "w": 0.42,
+      "h": 0.14,
+      "color": "#9B9BB4",
+      "size": 0.085,
+      "align": "end",
+      "maxLines": 1
+    }
+  ]
+}

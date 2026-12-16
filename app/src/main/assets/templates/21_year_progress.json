@@ -1,0 +1,54 @@
+{
+  "name": "Year Progress",
+  "category": "Countdown",
+  "tap": "refresh",
+  "bg": {
+    "colors": [
+      "#0D0D14",
+      "#1B182E"
+    ],
+    "angle": 180,
+    "radius": 0.16,
+    "stroke": "#33F5C451"
+  },
+  "layers": [
+    {
+      "id": "yr",
+      "type": "text",
+      "text": "{year}",
+      "x": 0.08,
+      "y": 0.12,
+      "w": 0.5,
+      "h": 0.34,
+      "color": "#F5C451",
+      "size": 0.3,
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "m",
+      "type": "text",
+      "text": "{month}",
+      "x": 0.08,
+      "y": 0.48,
+      "w": 0.84,
+      "h": 0.16,
+      "color": "#D4D4E8",
+      "size": 0.1,
+      "font": "mono",
+      "maxLines": 1
+    },
+    {
+      "id": "bar",
+      "type": "progress",
+      "value": "year_progress",
+      "x": 0.08,
+      "y": 0.72,
+      "w": 0.84,
+      "h": 0.12,
+      "color": "#F5C451",
+      "track": "#28FFFFFF"
+    }
+  ]
+}

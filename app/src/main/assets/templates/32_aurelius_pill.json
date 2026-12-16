@@ -1,0 +1,58 @@
+{
+  "name": "Aurelius Pill",
+  "category": "Stoic",
+  "tap": "next_quote",
+  "tapLeft": "prev_quote",
+  "tapRight": "next_quote",
+  "recommendedSize": "4\u00d71",
+  "bg": {
+    "colors": [
+      "#1A1714",
+      "#2E261E"
+    ],
+    "angle": 90,
+    "radius": 0.48,
+    "stroke": "#55D4AF37",
+    "shape": "pill"
+  },
+  "layers": [
+    {
+      "id": "ico",
+      "type": "icon",
+      "iconName": "quote",
+      "x": 0.04,
+      "y": 0.14,
+      "w": 0.1,
+      "h": 0.72,
+      "color": "#D4AF37"
+    },
+    {
+      "id": "q",
+      "type": "text",
+      "text": "{quote}",
+      "x": 0.16,
+      "y": 0.16,
+      "w": 0.74,
+      "h": 0.48,
+      "color": "#FAF6EE",
+      "size": 0.14,
+      "font": "serif",
+      "italic": true,
+      "valign": "center",
+      "maxLines": 2
+    },
+    {
+      "id": "a",
+      "type": "text",
+      "text": "\u2014 {author}",
+      "x": 0.16,
+      "y": 0.66,
+      "w": 0.74,
+      "h": 0.2,
+      "color": "#D4AF37",
+      "size": 0.12,
+      "bold": true,
+      "maxLines": 1
+    }
+  ]
+}

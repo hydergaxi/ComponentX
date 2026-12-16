@@ -1,0 +1,55 @@
+{
+  "version": 2,
+  "name": "Cyber Date Pill",
+  "category": "Cyber",
+  "recommendedSize": "2×1",
+  "tap": "open_calendar",
+  "bg": {
+    "colors": [
+      "#0D0D0F",
+      "#151519"
+    ],
+    "radius": 0.26,
+    "stroke": "#27272A",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "text",
+      "x": 0.08,
+      "y": 0.18,
+      "w": 0.34,
+      "h": 0.64,
+      "text": "{day}",
+      "color": "#FAFAFA",
+      "size": 0.46,
+      "bold": true,
+      "align": "center",
+      "valign": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.44,
+      "y": 0.2,
+      "w": 0.5,
+      "h": 0.26,
+      "text": "{weekday}",
+      "color": "#A1A1AA",
+      "size": 0.16,
+      "bold": true,
+      "uppercase": true
+    },
+    {
+      "type": "text",
+      "x": 0.44,
+      "y": 0.48,
+      "w": 0.5,
+      "h": 0.34,
+      "text": "{month_name}",
+      "color": "#FACC15",
+      "size": 0.22,
+      "bold": true,
+      "uppercase": true
+    }
+  ]
+}

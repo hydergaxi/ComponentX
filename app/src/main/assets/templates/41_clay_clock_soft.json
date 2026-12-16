@@ -1,0 +1,87 @@
+{
+  "name": "Clay Soft Clock",
+  "category": "Clay",
+  "recommendedSize": "4×2",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#FFF2ED",
+      "#F6D9CE"
+    ],
+    "angle": 145,
+    "radius": 0.24,
+    "stroke": "#FFFFFF",
+    "strokeWidth": 2.2,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "time",
+      "type": "text",
+      "text": "{time}",
+      "x": 0.08,
+      "y": 0.14,
+      "w": 0.56,
+      "h": 0.48,
+      "size": 0.42,
+      "color": "#2A1F1D",
+      "font": "sans",
+      "bold": true,
+      "valign": "center"
+    },
+    {
+      "id": "date",
+      "type": "text",
+      "text": "{weekday} · {day} {month_short}",
+      "x": 0.08,
+      "y": 0.66,
+      "w": 0.56,
+      "h": 0.2,
+      "size": 0.12,
+      "color": "#7A5B53",
+      "font": "sans",
+      "bold": true,
+      "valign": "center"
+    },
+    {
+      "id": "pill",
+      "type": "rect",
+      "x": 0.68,
+      "y": 0.16,
+      "w": 0.24,
+      "h": 0.68,
+      "color": "#FF6B6B",
+      "radius": 0.28
+    },
+    {
+      "id": "month_s",
+      "type": "text",
+      "text": "{month_short}",
+      "x": 0.7,
+      "y": 0.22,
+      "w": 0.2,
+      "h": 0.18,
+      "size": 0.12,
+      "color": "#FFE8E5",
+      "font": "sans",
+      "bold": true,
+      "align": "center",
+      "valign": "center"
+    },
+    {
+      "id": "day_n",
+      "type": "text",
+      "text": "{day}",
+      "x": 0.7,
+      "y": 0.42,
+      "w": 0.2,
+      "h": 0.36,
+      "size": 0.3,
+      "color": "#FFFFFF",
+      "font": "sans",
+      "bold": true,
+      "align": "center",
+      "valign": "center"
+    }
+  ]
+}

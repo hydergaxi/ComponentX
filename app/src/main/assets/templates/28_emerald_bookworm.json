@@ -1,0 +1,45 @@
+{
+  "name": "Emerald Library",
+  "category": "Quotes",
+  "tap": "next_quote",
+  "tapLeft": "prev_quote",
+  "tapRight": "next_quote",
+  "bg": {
+    "colors": [
+      "#081C15",
+      "#1B4332"
+    ],
+    "angle": 315,
+    "radius": 0.16,
+    "stroke": "#4495D5B2"
+  },
+  "layers": [
+    {
+      "id": "q",
+      "type": "text",
+      "text": "\u201c{quote}\u201d",
+      "x": 0.08,
+      "y": 0.14,
+      "w": 0.84,
+      "h": 0.56,
+      "color": "#F0FDF4",
+      "size": 0.135,
+      "font": "serif",
+      "valign": "center",
+      "maxLines": 4
+    },
+    {
+      "id": "a",
+      "type": "text",
+      "text": "{author} \u00b7 {source}",
+      "x": 0.08,
+      "y": 0.76,
+      "w": 0.84,
+      "h": 0.14,
+      "color": "#95D5B2",
+      "size": 0.085,
+      "bold": true,
+      "maxLines": 1
+    }
+  ]
+}

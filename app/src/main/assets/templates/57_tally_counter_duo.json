@@ -1,0 +1,106 @@
+{
+  "name": "Tally Counter",
+  "category": "Clay",
+  "recommendedSize": "4\u00d72",
+  "tap": "inc_counter",
+  "tapLeft": "dec_counter",
+  "tapRight": "inc_counter",
+  "bg": {
+    "colors": [
+      "#FFF5F0",
+      "#F8DDD2"
+    ],
+    "angle": 145,
+    "radius": 0.24,
+    "stroke": "#FFFFFF",
+    "strokeWidth": 2.0,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "lbl",
+      "type": "text",
+      "text": "{counter_name}",
+      "x": 0.08,
+      "y": 0.12,
+      "w": 0.84,
+      "h": 0.18,
+      "size": 0.12,
+      "color": "#7C5247",
+      "font": "sans",
+      "bold": true,
+      "uppercase": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "min_bg",
+      "type": "rect",
+      "x": 0.08,
+      "y": 0.36,
+      "w": 0.22,
+      "h": 0.48,
+      "color": "#F3C6B6",
+      "radius": 0.32
+    },
+    {
+      "id": "min_t",
+      "type": "text",
+      "text": "\u2212",
+      "x": 0.08,
+      "y": 0.36,
+      "w": 0.22,
+      "h": 0.48,
+      "size": 0.3,
+      "color": "#5C352B",
+      "font": "sans",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "val",
+      "type": "text",
+      "text": "{counter_value}",
+      "x": 0.32,
+      "y": 0.34,
+      "w": 0.36,
+      "h": 0.52,
+      "size": 0.42,
+      "color": "#2A1F1D",
+      "font": "mono",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "pls_bg",
+      "type": "rect",
+      "x": 0.7,
+      "y": 0.36,
+      "w": 0.22,
+      "h": 0.48,
+      "color": "#FF6B6B",
+      "radius": 0.32
+    },
+    {
+      "id": "pls_t",
+      "type": "text",
+      "text": "+",
+      "x": 0.7,
+      "y": 0.36,
+      "w": 0.22,
+      "h": 0.48,
+      "size": 0.3,
+      "color": "#FFFFFF",
+      "font": "sans",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

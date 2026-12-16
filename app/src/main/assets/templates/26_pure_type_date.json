@@ -1,0 +1,59 @@
+{
+  "name": "Pure Type Date",
+  "category": "Minimal",
+  "tap": "refresh",
+  "bg": {
+    "colors": [
+      "#0E0E12",
+      "#17171F"
+    ],
+    "angle": 180,
+    "radius": 0.14,
+    "stroke": "#22FFFFFF"
+  },
+  "layers": [
+    {
+      "id": "wd",
+      "type": "text",
+      "text": "{weekday}",
+      "x": 0.08,
+      "y": 0.16,
+      "w": 0.84,
+      "h": 0.22,
+      "color": "#FFFFFF",
+      "size": 0.18,
+      "font": "light",
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "dt",
+      "type": "text",
+      "text": "{date}  ·  {year}",
+      "x": 0.08,
+      "y": 0.44,
+      "w": 0.84,
+      "h": 0.2,
+      "color": "#F5C451",
+      "size": 0.13,
+      "font": "mono",
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "tm",
+      "type": "text",
+      "text": "{time}  |  {battery}",
+      "x": 0.08,
+      "y": 0.7,
+      "w": 0.84,
+      "h": 0.15,
+      "color": "#8E8EA0",
+      "size": 0.09,
+      "align": "center",
+      "maxLines": 1
+    }
+  ]
+}

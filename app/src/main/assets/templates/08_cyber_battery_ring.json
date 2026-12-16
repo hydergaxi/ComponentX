@@ -1,0 +1,84 @@
+{
+  "name": "Cyber Ring",
+  "category": "Battery",
+  "tap": "refresh",
+  "recommendedSize": "4\u00d72",
+  "bg": {
+    "colors": [
+      "#050811",
+      "#0C1A2B"
+    ],
+    "angle": 135,
+    "radius": 0.18,
+    "stroke": "#5500F5D4"
+  },
+  "layers": [
+    {
+      "id": "ring",
+      "type": "ring",
+      "value": "battery",
+      "x": 0.08,
+      "y": 0.14,
+      "w": 0.4,
+      "h": 0.72,
+      "color": "#00F5D4",
+      "track": "#2200F5D4",
+      "strokeWidth": 14
+    },
+    {
+      "id": "pct",
+      "type": "text",
+      "text": "{battery}",
+      "x": 0.12,
+      "y": 0.36,
+      "w": 0.32,
+      "h": 0.28,
+      "color": "#FFFFFF",
+      "size": 0.18,
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "lbl",
+      "type": "text",
+      "text": "POWER CELL",
+      "x": 0.54,
+      "y": 0.24,
+      "w": 0.38,
+      "h": 0.14,
+      "color": "#00F5D4",
+      "size": 0.09,
+      "font": "mono",
+      "bold": true,
+      "maxLines": 1
+    },
+    {
+      "id": "st",
+      "type": "text",
+      "text": "{battery_status}",
+      "x": 0.54,
+      "y": 0.42,
+      "w": 0.38,
+      "h": 0.2,
+      "color": "#FFFFFF",
+      "size": 0.14,
+      "bold": true,
+      "maxLines": 1
+    },
+    {
+      "id": "tm",
+      "type": "text",
+      "text": "{date}",
+      "x": 0.54,
+      "y": 0.65,
+      "w": 0.38,
+      "h": 0.14,
+      "color": "#7F9BB2",
+      "size": 0.09,
+      "font": "mono",
+      "maxLines": 1
+    }
+  ]
+}

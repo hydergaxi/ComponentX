@@ -1,0 +1,107 @@
+{
+  "name": "Launch Countdown",
+  "category": "Countdown",
+  "tap": "refresh",
+  "bg": {
+    "colors": [
+      "#0E1328",
+      "#2B1E5C"
+    ],
+    "angle": 135,
+    "radius": 0.16,
+    "stroke": "#559B72FF"
+  },
+  "layers": [
+    {
+      "id": "lbl",
+      "type": "text",
+      "text": "COUNTDOWN",
+      "x": 0.08,
+      "y": 0.1,
+      "w": 0.54,
+      "h": 0.13,
+      "color": "#B695FF",
+      "size": 0.085,
+      "font": "mono",
+      "bold": true,
+      "maxLines": 1
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "text": "{countdown_title}",
+      "x": 0.08,
+      "y": 0.25,
+      "w": 0.56,
+      "h": 0.24,
+      "color": "#FFFFFF",
+      "size": 0.18,
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "dt",
+      "type": "text",
+      "text": "TARGET · {countdown_date}",
+      "x": 0.08,
+      "y": 0.52,
+      "w": 0.56,
+      "h": 0.13,
+      "color": "#9FA6C9",
+      "size": 0.08,
+      "font": "mono",
+      "maxLines": 1
+    },
+    {
+      "id": "bar",
+      "type": "progress",
+      "value": "countdown_progress",
+      "x": 0.08,
+      "y": 0.75,
+      "w": 0.54,
+      "h": 0.1,
+      "color": "#9B72FF",
+      "track": "#33FFFFFF"
+    },
+    {
+      "id": "pill",
+      "type": "rect",
+      "x": 0.68,
+      "y": 0.16,
+      "w": 0.25,
+      "h": 0.68,
+      "color": "#26FFFFFF",
+      "radius": 0.22
+    },
+    {
+      "id": "days",
+      "type": "text",
+      "text": "{countdown_days}",
+      "x": 0.68,
+      "y": 0.22,
+      "w": 0.25,
+      "h": 0.38,
+      "color": "#F5C451",
+      "size": 0.3,
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "dlbl",
+      "type": "text",
+      "text": "DAYS",
+      "x": 0.68,
+      "y": 0.62,
+      "w": 0.25,
+      "h": 0.14,
+      "color": "#FFFFFF",
+      "size": 0.085,
+      "font": "mono",
+      "align": "center",
+      "maxLines": 1
+    }
+  ]
+}

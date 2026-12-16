@@ -1,0 +1,78 @@
+{
+  "name": "Daily Steps",
+  "category": "Habit",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#0A1C1A",
+      "#133632"
+    ],
+    "angle": 315,
+    "radius": 0.16,
+    "stroke": "#442DD4BF"
+  },
+  "layers": [
+    {
+      "id": "ring",
+      "type": "ring",
+      "value": "steps_progress",
+      "x": 0.07,
+      "y": 0.14,
+      "w": 0.38,
+      "h": 0.72,
+      "color": "#2DD4BF",
+      "track": "#22FFFFFF",
+      "strokeWidth": 14
+    },
+    {
+      "id": "ico",
+      "type": "icon",
+      "iconName": "steps",
+      "x": 0.18,
+      "y": 0.34,
+      "w": 0.16,
+      "h": 0.32,
+      "color": "#2DD4BF"
+    },
+    {
+      "id": "lbl",
+      "type": "text",
+      "text": "DAILY STEPS",
+      "x": 0.5,
+      "y": 0.18,
+      "w": 0.44,
+      "h": 0.14,
+      "color": "#5EEAD4",
+      "size": 0.085,
+      "bold": true,
+      "maxLines": 1
+    },
+    {
+      "id": "val",
+      "type": "text",
+      "text": "{steps}",
+      "x": 0.5,
+      "y": 0.36,
+      "w": 0.44,
+      "h": 0.28,
+      "color": "#FFFFFF",
+      "size": 0.24,
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "g",
+      "type": "text",
+      "text": "GOAL {steps_goal}",
+      "x": 0.5,
+      "y": 0.68,
+      "w": 0.44,
+      "h": 0.14,
+      "color": "#99F6E4",
+      "size": 0.08,
+      "font": "mono",
+      "maxLines": 1
+    }
+  ]
+}

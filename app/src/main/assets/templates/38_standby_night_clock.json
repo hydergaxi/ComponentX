@@ -1,0 +1,52 @@
+{
+  "version": 2,
+  "name": "StandBy Night",
+  "category": "Clock",
+  "recommendedSize": "4\u00d72",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#080303",
+      "#000000"
+    ],
+    "angle": 315,
+    "radius": 0.2,
+    "opacity": 1.0,
+    "shape": "squircle",
+    "stroke": "#33FF453A",
+    "strokeWidth": 1.3
+  },
+  "layers": [
+    {
+      "id": "tm",
+      "type": "text",
+      "text": "{time}",
+      "x": 0.06,
+      "y": 0.12,
+      "w": 0.88,
+      "h": 0.56,
+      "color": "#FF5B4D",
+      "size": 0.5,
+      "font": "condensed",
+      "bold": true,
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "dt",
+      "type": "text",
+      "text": "{weekday_short}  \u00b7  {day} {month_short}  \u00b7  {battery}",
+      "x": 0.08,
+      "y": 0.72,
+      "w": 0.84,
+      "h": 0.16,
+      "color": "#AAFF5B4D",
+      "size": 0.105,
+      "font": "mono",
+      "align": "center",
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

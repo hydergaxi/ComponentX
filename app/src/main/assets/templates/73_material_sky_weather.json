@@ -1,0 +1,105 @@
+{
+  "name": "Sky Blue Weather",
+  "category": "Weather",
+  "recommendedSize": "4\u00d72",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#0EA5E9",
+      "#0369A1"
+    ],
+    "angle": 145,
+    "radius": 0.24,
+    "stroke": "#7DD3FC",
+    "strokeWidth": 1.5,
+    "shape": "squircle"
+  },
+  "layers": [
+    {
+      "id": "ico",
+      "type": "icon",
+      "iconName": "sun",
+      "x": 0.07,
+      "y": 0.14,
+      "w": 0.16,
+      "h": 0.32,
+      "color": "#FDE047"
+    },
+    {
+      "id": "temp",
+      "type": "text",
+      "text": "{weather_temp}",
+      "x": 0.25,
+      "y": 0.12,
+      "w": 0.34,
+      "h": 0.42,
+      "size": 0.34,
+      "color": "#FFFFFF",
+      "font": "sans",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "city",
+      "type": "text",
+      "text": "{weather_city}",
+      "x": 0.07,
+      "y": 0.56,
+      "w": 0.5,
+      "h": 0.18,
+      "size": 0.13,
+      "color": "#FFFFFF",
+      "font": "sans",
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "cond",
+      "type": "text",
+      "text": "{weather_cond}",
+      "x": 0.07,
+      "y": 0.74,
+      "w": 0.5,
+      "h": 0.15,
+      "size": 0.1,
+      "color": "#E0F2FE",
+      "font": "sans",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "time",
+      "type": "text",
+      "text": "{time}",
+      "x": 0.6,
+      "y": 0.24,
+      "w": 0.33,
+      "h": 0.34,
+      "size": 0.26,
+      "color": "#FFFFFF",
+      "font": "mono",
+      "bold": true,
+      "align": "end",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "date",
+      "type": "text",
+      "text": "{date}",
+      "x": 0.6,
+      "y": 0.6,
+      "w": 0.33,
+      "h": 0.18,
+      "size": 0.11,
+      "color": "#BAE6FD",
+      "font": "sans",
+      "bold": true,
+      "align": "end",
+      "valign": "center",
+      "maxLines": 1
+    }
+  ]
+}

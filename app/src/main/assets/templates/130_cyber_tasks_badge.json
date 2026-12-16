@@ -1,0 +1,103 @@
+{
+  "version": 2,
+  "name": "Cyber Tasks Badge",
+  "category": "Cyber",
+  "recommendedSize": "4×2",
+  "tap": "toggle_todo",
+  "bg": {
+    "colors": [
+      "#0D0D0F",
+      "#151519"
+    ],
+    "radius": 0.16,
+    "stroke": "#27272A",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "rect",
+      "x": 0.04,
+      "y": 0.1,
+      "w": 0.22,
+      "h": 0.8,
+      "color": "#FACC15",
+      "radius": 0.2
+    },
+    {
+      "type": "text",
+      "x": 0.05,
+      "y": 0.22,
+      "w": 0.2,
+      "h": 0.36,
+      "text": "{todo_open_count}",
+      "color": "#09090B",
+      "size": 0.26,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.05,
+      "y": 0.62,
+      "w": 0.2,
+      "h": 0.16,
+      "text": "Tasks",
+      "color": "#18181B",
+      "size": 0.078,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.31,
+      "y": 0.14,
+      "w": 0.64,
+      "h": 0.18,
+      "text": "{todo_1}",
+      "color": "#FAFAFA",
+      "size": 0.086,
+      "bold": true,
+      "maxLines": 1
+    },
+    {
+      "type": "rect",
+      "x": 0.31,
+      "y": 0.36,
+      "w": 0.63,
+      "h": 0.01,
+      "color": "#27272A",
+      "radius": 0.5
+    },
+    {
+      "type": "text",
+      "x": 0.31,
+      "y": 0.41,
+      "w": 0.64,
+      "h": 0.18,
+      "text": "{todo_2}",
+      "color": "#D4D4D8",
+      "size": 0.084,
+      "maxLines": 1
+    },
+    {
+      "type": "rect",
+      "x": 0.31,
+      "y": 0.63,
+      "w": 0.63,
+      "h": 0.01,
+      "color": "#27272A",
+      "radius": 0.5
+    },
+    {
+      "type": "text",
+      "x": 0.31,
+      "y": 0.68,
+      "w": 0.64,
+      "h": 0.18,
+      "text": "{todo_3}",
+      "color": "#A1A1AA",
+      "size": 0.082,
+      "maxLines": 1
+    }
+  ]
+}

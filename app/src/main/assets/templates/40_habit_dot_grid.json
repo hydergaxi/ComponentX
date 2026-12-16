@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "name": "Habit Matrix",
+  "category": "Habit",
+  "recommendedSize": "4\u00d72",
+  "tap": "increment_habit",
+  "bg": {
+    "colors": [
+      "#101815",
+      "#0A100E"
+    ],
+    "angle": 315,
+    "radius": 0.2,
+    "opacity": 1.0,
+    "shape": "squircle",
+    "stroke": "#3330D158",
+    "strokeWidth": 1.3
+  },
+  "layers": [
+    {
+      "id": "ic",
+      "type": "icon",
+      "iconName": "flame",
+      "x": 0.07,
+      "y": 0.11,
+      "w": 0.08,
+      "h": 0.2,
+      "color": "#30D158"
+    },
+    {
+      "id": "nm",
+      "type": "text",
+      "text": "{habit_name}",
+      "x": 0.17,
+      "y": 0.11,
+      "w": 0.46,
+      "h": 0.2,
+      "color": "#FFFFFF",
+      "size": 0.14,
+      "bold": true,
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "st",
+      "type": "text",
+      "text": "{habit_streak_label}",
+      "x": 0.63,
+      "y": 0.12,
+      "w": 0.3,
+      "h": 0.18,
+      "color": "#30D158",
+      "size": 0.1,
+      "font": "mono",
+      "bold": true,
+      "align": "end",
+      "valign": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "dots",
+      "type": "dots",
+      "value": "habit_progress",
+      "x": 0.07,
+      "y": 0.38,
+      "w": 0.86,
+      "h": 0.48,
+      "color": "#30D158",
+      "track": "#22FFFFFF",
+      "cols": 15,
+      "rows": 2
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "version": 2,
+  "name": "Cyan Split Weather",
+  "category": "Weather",
+  "recommendedSize": "4×2",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#0B0D12",
+      "#11151E"
+    ],
+    "radius": 0.16,
+    "stroke": "#1E293B",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "rect",
+      "x": 0.04,
+      "y": 0.1,
+      "w": 0.38,
+      "h": 0.8,
+      "color": "#00B4FF",
+      "radius": 0.18
+    },
+    {
+      "type": "icon",
+      "x": 0.16,
+      "y": 0.16,
+      "w": 0.14,
+      "h": 0.28,
+      "iconName": "cloud_sun",
+      "color": "#08121E"
+    },
+    {
+      "type": "text",
+      "x": 0.06,
+      "y": 0.48,
+      "w": 0.34,
+      "h": 0.14,
+      "text": "{weather_cond}",
+      "color": "#082F49",
+      "size": 0.068,
+      "bold": true,
+      "uppercase": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.06,
+      "y": 0.64,
+      "w": 0.34,
+      "h": 0.22,
+      "text": "{weather_temp}",
+      "color": "#08121E",
+      "size": 0.14,
+      "bold": true,
+      "align": "center"
+    },
+    {
+      "type": "text",
+      "x": 0.47,
+      "y": 0.12,
+      "w": 0.48,
+      "h": 0.16,
+      "text": "{weather_city}",
+      "color": "#F8FAFC",
+      "size": 0.1,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 0.47,
+      "y": 0.34,
+      "w": 0.22,
+      "h": 0.14,
+      "text": "{weekday_short}",
+      "color": "#94A3B8",
+      "size": 0.072,
+      "bold": true,
+      "uppercase": true
+    },
+    {
+      "type": "icon",
+      "x": 0.68,
+      "y": 0.34,
+      "w": 0.08,
+      "h": 0.14,
+      "iconName": "cloud_sun",
+      "color": "#00B4FF"
+    },
+    {
+      "type": "text",
+      "x": 0.78,
+      "y": 0.34,
+      "w": 0.18,
+      "h": 0.14,
+      "text": "{weather_temp}",
+      "color": "#F8FAFC",
+      "size": 0.072,
+      "bold": true,
+      "align": "end"
+    },
+    {
+      "type": "text",
+      "x": 0.47,
+      "y": 0.54,
+      "w": 0.22,
+      "h": 0.14,
+      "text": "SKY",
+      "color": "#94A3B8",
+      "size": 0.072,
+      "bold": true
+    },
+    {
+      "type": "icon",
+      "x": 0.68,
+      "y": 0.54,
+      "w": 0.08,
+      "h": 0.14,
+      "iconName": "bolt",
+      "color": "#00B4FF"
+    },
+    {
+      "type": "text",
+      "x": 0.78,
+      "y": 0.54,
+      "w": 0.18,
+      "h": 0.14,
+      "text": "{weather_cond}",
+      "color": "#F8FAFC",
+      "size": 0.072,
+      "bold": true,
+      "align": "end"
+    },
+    {
+      "type": "text",
+      "x": 0.47,
+      "y": 0.74,
+      "w": 0.48,
+      "h": 0.14,
+      "text": "{date} · {time}",
+      "color": "#64748B",
+      "size": 0.068,
+      "font": "mono"
+    }
+  ]
+}

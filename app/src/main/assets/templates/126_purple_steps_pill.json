@@ -1,0 +1,60 @@
+{
+  "version": 2,
+  "name": "Purple Steps Pill",
+  "category": "Fitness",
+  "recommendedSize": "2×1",
+  "tap": "open_app",
+  "bg": {
+    "colors": [
+      "#FFFFFF",
+      "#FAF5FF"
+    ],
+    "radius": 0.26,
+    "stroke": "#E9D5FF",
+    "strokeWidth": 1.5
+  },
+  "layers": [
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.14,
+      "w": 0.56,
+      "h": 0.36,
+      "text": "{steps}",
+      "color": "#1E1B4B",
+      "size": 0.28,
+      "bold": true
+    },
+    {
+      "type": "text",
+      "x": 0.1,
+      "y": 0.5,
+      "w": 0.5,
+      "h": 0.2,
+      "text": "Steps",
+      "color": "#6B7280",
+      "size": 0.14,
+      "bold": true
+    },
+    {
+      "type": "icon",
+      "x": 0.72,
+      "y": 0.14,
+      "w": 0.2,
+      "h": 0.42,
+      "iconName": "runner",
+      "color": "#7C3AED"
+    },
+    {
+      "type": "progress",
+      "x": 0.1,
+      "y": 0.76,
+      "w": 0.8,
+      "h": 0.12,
+      "color": "#7C3AED",
+      "track": "#EDE9FE",
+      "value": "steps_progress",
+      "radius": 0.5
+    }
+  ]
+}

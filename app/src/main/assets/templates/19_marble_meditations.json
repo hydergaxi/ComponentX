@@ -1,0 +1,61 @@
+{
+  "name": "Marble Meditations",
+  "category": "Stoic",
+  "tap": "next_quote",
+  "tapLeft": "prev_quote",
+  "tapRight": "next_quote",
+  "bg": {
+    "colors": [
+      "#F4F1EA",
+      "#E3DDD0"
+    ],
+    "angle": 315,
+    "radius": 0.16,
+    "stroke": "#338C7355"
+  },
+  "layers": [
+    {
+      "id": "hdr",
+      "type": "text",
+      "text": "DAILY MEDITATION",
+      "x": 0.08,
+      "y": 0.1,
+      "w": 0.84,
+      "h": 0.12,
+      "color": "#8C7355",
+      "size": 0.08,
+      "bold": true,
+      "align": "center",
+      "maxLines": 1
+    },
+    {
+      "id": "q",
+      "type": "text",
+      "text": "“{quote}”",
+      "x": 0.08,
+      "y": 0.24,
+      "w": 0.84,
+      "h": 0.5,
+      "color": "#221F1A",
+      "size": 0.165,
+      "font": "serif",
+      "italic": true,
+      "align": "center",
+      "valign": "center"
+    },
+    {
+      "id": "a",
+      "type": "text",
+      "text": "— {author}",
+      "x": 0.08,
+      "y": 0.78,
+      "w": 0.84,
+      "h": 0.13,
+      "color": "#6E5A42",
+      "size": 0.085,
+      "bold": true,
+      "align": "center",
+      "maxLines": 1
+    }
+  ]
+}
