@@ -113,16 +113,50 @@ fun WidgetComposable(
                     .fillMaxSize()
                     .clip(clipShape)
             ) {
-                // Vector gradient background + optional Liquid Glass specular sheen
-                if (bgAlpha > 0.01f || spec.bg.glass) {
-                    Canvas(Modifier.fillMaxSize()) {
-                        val rad = Math.toRadians(spec.bg.angle.toDouble())
-                        val dx = cos(rad).toFloat()
-                        val dy = sin(rad).toFloat()
-                        val cx = size.width / 2f
-                        val cy = size.height / 2f
-                        val half = (abs(dx) * size.width + abs(dy) * size.height) / 2f
-                        if (bgAlpha > 0.01f) {
+                // SDF Optical Liquid Glass background (1:1 visual parity with Home Screen RemoteViews)
+                if (spec.bg.glass) {
+                    val glassSurface = remember(
+                        spec.bg,
+                        bgColors,
+                        bgPhoto,
+                        wPx.roundToInt(),
+                        hPx.roundToInt(),
+                        spec.materialYou
+                    ) {
+                        val maxDim = 480f
+                        val scale = min(1f, maxDim / max(wPx, hPx).coerceAtLeast(1f))
+                        val gw = (wPx * scale).roundToInt().coerceAtLeast(16)
+                        val gh = (hPx * scale).roundToInt().coerceAtLeast(16)
+                        val argbColors = bgColors.map { it.toArgb() }.toIntArray()
+                        val scrimInt = if (spec.bg.imageUri.isNotBlank() && spec.bg.imageOverlay.isNotBlank()) {
+                            resolveComposeColor(ctx, spec, spec.bg.imageOverlay, Color(0x66000000)).toArgb()
+                        } else null
+                        LiquidGlassEngine.renderGlassSurfaceBitmap(
+                            bg = spec.bg,
+                            w = gw,
+                            h = gh,
+                            resolvedColors = argbColors,
+                            bgAlpha = bgAlpha,
+                            photo = bgPhoto?.asAndroidBitmap(),
+                            scrimColor = scrimInt
+                        ).asImageBitmap()
+                    }
+                    Image(
+                        bitmap = glassSurface,
+                        contentDescription = null,
+                        modifier = Modifier.fillMaxSize(),
+                        contentScale = ContentScale.FillBounds
+                    )
+                } else {
+                    // Vector gradient background
+                    if (bgAlpha > 0.01f) {
+                        Canvas(Modifier.fillMaxSize()) {
+                            val rad = Math.toRadians(spec.bg.angle.toDouble())
+                            val dx = cos(rad).toFloat()
+                            val dy = sin(rad).toFloat()
+                            val cx = size.width / 2f
+                            val cy = size.height / 2f
+                            val half = (abs(dx) * size.width + abs(dy) * size.height) / 2f
                             drawRect(
                                 brush = Brush.linearGradient(
                                     colors = bgColors,
@@ -131,35 +165,20 @@ fun WidgetComposable(
                                 )
                             )
                         }
-                        if (spec.bg.glass) {
-                            // Top-left Liquid Glass specular highlight gradient
-                            drawRect(
-                                brush = Brush.linearGradient(
-                                    colors = listOf(
-                                        Color.White.copy(alpha = 0.24f),
-                                        Color.White.copy(alpha = 0.05f),
-                                        Color.Transparent,
-                                        Color.White.copy(alpha = 0.08f)
-                                    ),
-                                    start = Offset(0f, 0f),
-                                    end = Offset(size.width, size.height)
-                                )
-                            )
-                        }
                     }
-                }
 
-                // Optional background photo + scrim
-                if (bgPhoto != null) {
-                    Image(
-                        bitmap = bgPhoto,
-                        contentDescription = null,
-                        modifier = Modifier.fillMaxSize(),
-                        contentScale = ContentScale.Crop
-                    )
-                    if (spec.bg.imageOverlay.isNotBlank()) {
-                        val scrim = resolveComposeColor(ctx, spec, spec.bg.imageOverlay, Color(0x66000000))
-                        Canvas(Modifier.fillMaxSize()) { drawRect(scrim) }
+                    // Optional background photo + scrim
+                    if (bgPhoto != null) {
+                        Image(
+                            bitmap = bgPhoto,
+                            contentDescription = null,
+                            modifier = Modifier.fillMaxSize(),
+                            contentScale = ContentScale.Crop
+                        )
+                        if (spec.bg.imageOverlay.isNotBlank()) {
+                            val scrim = resolveComposeColor(ctx, spec, spec.bg.imageOverlay, Color(0x66000000))
+                            Canvas(Modifier.fillMaxSize()) { drawRect(scrim) }
+                        }
                     }
                 }
 

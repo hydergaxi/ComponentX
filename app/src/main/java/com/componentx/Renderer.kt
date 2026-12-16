@@ -93,47 +93,8 @@ object Renderer {
         return bmp
     }
 
-    private fun buildBackgroundClipPath(bg: Background, w: Float, h: Float, inset: Float): Path {
-        if (bg.shape == "scallop" || bg.shape == "flower" || bg.shape == "clover") {
-            val cx = w / 2f
-            val cy = h / 2f
-            val rx = max(w / 2f - inset, 1f)
-            val ry = max(h / 2f - inset, 1f)
-            val petals = when (bg.shape) { "clover" -> 4; "flower" -> 8; else -> 12 }
-            val amp = when (bg.shape) { "clover" -> 0.145f; "flower" -> 0.082f; else -> 0.055f }
-            val phase = if (bg.shape == "clover") PI else 0.0
-            val steps = 180
-            val p = Path()
-            for (i in 0..steps) {
-                val theta = (i.toDouble() / steps) * 2.0 * PI
-                val mod = 1f - amp + amp * cos(petals * theta + phase).toFloat()
-                val px = cx + rx * mod * cos(theta).toFloat()
-                val py = cy + ry * mod * sin(theta).toFloat()
-                if (i == 0) p.moveTo(px, py) else p.lineTo(px, py)
-            }
-            p.close()
-            return p
-        }
-        if (bg.shape == "circle") {
-            val rad = max(min(w, h) / 2f - inset, 1f)
-            return Path().apply { addCircle(w / 2f, h / 2f, rad, Path.Direction.CW) }
-        }
-        if (bg.shape == "arch") {
-            val topR = max((w - inset * 2f) / 2f, 1f)
-            val botR = max(0.20f * min(w, h) - inset, 0f)
-            val radii = floatArrayOf(topR, topR, topR, topR, botR, botR, botR, botR)
-            return Path().apply { addRoundRect(RectF(inset, inset, w - inset, h - inset), radii, Path.Direction.CW) }
-        }
-        val effectiveFrac = when (bg.shape) {
-            "pill" -> 0.49f
-            "squircle" -> bg.radius.coerceIn(0.18f, 0.34f)
-            else -> bg.radius.coerceIn(0f, 0.49f)
-        }
-        val r = max(effectiveFrac * min(w, h) - inset, 0f)
-        return Path().apply {
-            addRoundRect(RectF(inset, inset, w - inset, h - inset), r, r, Path.Direction.CW)
-        }
-    }
+    private fun buildBackgroundClipPath(bg: Background, w: Float, h: Float, inset: Float): Path =
+        LiquidGlassEngine.buildClipPath(bg, w, h, inset)
 
     private fun resolveColor(ctx: Context, spec: WidgetSpec, raw: String, fallback: Int = Color.WHITE): Int {
         if (raw.isBlank()) return fallback
@@ -180,18 +141,40 @@ object Renderer {
         val bg = spec.bg
         val rect = RectF(0f, 0f, w.toFloat(), h.toFloat())
         val bgAlpha = bg.opacity.coerceIn(0f, 1f)
+        val rawColors = if (spec.materialYou && bg.colors.isEmpty()) {
+            listOf("@dynamic_bg", "@dynamic_bg2")
+        } else {
+            bg.colors
+        }
+        val colors = rawColors.map { applyAlpha(resolveColor(ctx, spec, it, Color.BLACK), bgAlpha) }
+            .ifEmpty { listOf(applyAlpha(Color.parseColor("#1C1C1E"), bgAlpha)) }
+            .let { if (it.size < 2) listOf(it[0], it[0]) else it }
+            .toIntArray()
+
+        val photo = if (bg.imageUri.isNotBlank()) {
+            val bgSrc = if (bg.imageUri == "@user_photo") UserData.photoPath(ctx, widgetId) else bg.imageUri
+            loadBitmap(bgSrc)
+        } else null
+
+        val scrimColor = if (bg.imageUri.isNotBlank() && bg.imageOverlay.isNotBlank()) {
+            resolveColor(ctx, spec, bg.imageOverlay, Color.parseColor("#66000000"))
+        } else null
+
+        if (bg.glass) {
+            LiquidGlassEngine.drawGlassBackground(
+                c = c,
+                bg = bg,
+                w = w,
+                h = h,
+                resolvedColors = colors,
+                bgAlpha = bgAlpha,
+                photo = photo,
+                scrimColor = scrimColor
+            )
+            return
+        }
 
         if (bgAlpha > 0.01f) {
-            val rawColors = if (spec.materialYou && bg.colors.isEmpty()) {
-                listOf("@dynamic_bg", "@dynamic_bg2")
-            } else {
-                bg.colors
-            }
-            val colors = rawColors.map { applyAlpha(resolveColor(ctx, spec, it, Color.BLACK), bgAlpha) }
-                .ifEmpty { listOf(applyAlpha(Color.parseColor("#1C1C1E"), bgAlpha)) }
-                .let { if (it.size < 2) listOf(it[0], it[0]) else it }
-                .toIntArray()
-
             val rad = Math.toRadians(bg.angle.toDouble())
             val dx = cos(rad).toFloat()
             val dy = sin(rad).toFloat()
@@ -207,30 +190,10 @@ object Renderer {
             c.drawRect(rect, p)
         }
 
-        if (bg.glass) {
-            val sheen = Paint(SHAPE_FLAGS).apply {
-                shader = LinearGradient(
-                    0f, 0f, w.toFloat(), h.toFloat(),
-                    intArrayOf(
-                        Color.argb(62, 255, 255, 255),
-                        Color.argb(14, 255, 255, 255),
-                        Color.TRANSPARENT,
-                        Color.argb(20, 255, 255, 255)
-                    ),
-                    null,
-                    Shader.TileMode.CLAMP
-                )
-            }
-            c.drawRect(rect, sheen)
-        }
-
-        if (bg.imageUri.isNotBlank()) {
-            val bgSrc = if (bg.imageUri == "@user_photo") UserData.photoPath(ctx, widgetId) else bg.imageUri
-            loadBitmap(bgSrc)?.let { photo -> drawCenterCrop(c, photo, rect) }
-            if (bg.imageOverlay.isNotBlank()) {
-                val scrim = Paint(SHAPE_FLAGS).apply {
-                    color = resolveColor(ctx, spec, bg.imageOverlay, Color.parseColor("#66000000"))
-                }
+        if (photo != null) {
+            drawCenterCrop(c, photo, rect)
+            if (scrimColor != null) {
+                val scrim = Paint(SHAPE_FLAGS).apply { color = scrimColor }
                 c.drawRect(rect, scrim)
             }
         }

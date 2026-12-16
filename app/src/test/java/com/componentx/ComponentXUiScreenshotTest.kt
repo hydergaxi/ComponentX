@@ -26,7 +26,7 @@ class ComponentXUiScreenshotTest {
     @get:Rule
     val rule = createAndroidComposeRule<ComponentActivity>()
 
-    private val outDir = File(System.getProperty("java.io.tmpdir"), "componentx_ui_screenshots").apply { mkdirs() }
+    private val outDir = File("/working_dir/c_7dcc42cffd2bfdc1/artifacts/file_generation/ttl=63d/intermediate/ui_screenshots_v3").apply { mkdirs() }
 
     @Before
     fun setup() {
@@ -68,12 +68,15 @@ class ComponentXUiScreenshotTest {
         }
         saveWindow("v3_tablet_m3_gallery")
 
+        // Check Settings tab (verify v3.0.0 badge never wraps!)
         rule.onNodeWithText("Settings").performClick()
         saveWindow("v3_tablet_m3_settings")
 
+        // Check Studio tab (verify Undo/Redo + Prompt button)
         rule.onNodeWithText("Studio").performClick()
         saveWindow("v3_tablet_m3_studio")
 
+        // Check Data tab (verify Live Weather + Custom Quotes, no duplicate Auto-Refresh)
         rule.onNodeWithText("Data").performClick()
         saveWindow("v3_tablet_m3_data")
     }

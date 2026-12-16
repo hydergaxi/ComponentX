@@ -793,16 +793,47 @@ private fun CanvasInspector(spec: WidgetSpec, onSpecChange: (WidgetSpec) -> Unit
         Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.SpaceBetween) {
             Column(Modifier.weight(1f)) {
                 Text("Liquid Glass", fontSize = 14.sp, fontWeight = FontWeight.Medium)
-                Text("Frosted specular sheen", fontSize = 12.sp, color = cx.textSecondary)
+                Text("Optical SDF refraction, RGB dispersion & Fresnel rim", fontSize = 12.sp, color = cx.textSecondary)
             }
             Switch(
                 checked = spec.bg.glass,
                 onCheckedChange = { on ->
                     val nextOpacity = if (on && spec.bg.opacity > 0.9f) 0.72f else spec.bg.opacity
-                    val nextStroke = if (on && spec.bg.stroke.isBlank()) "#55FFFFFF" else spec.bg.stroke
+                    val nextStroke = if (on && spec.bg.stroke.isBlank()) "#44FFFFFF" else spec.bg.stroke
                     onSpecChange(spec.copy(bg = spec.bg.copy(glass = on, opacity = nextOpacity, stroke = nextStroke)))
                 }
             )
+        }
+        if (spec.bg.glass) {
+            Text("Optical Glass Presets", fontSize = 12.sp, color = cx.textSecondary)
+            Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                listOf(
+                    "Clear Apple" to { b: Background -> b.copy(opacity = 0.28f, glassBlur = 0.22f, glassRefraction = 0.72f, glassDispersion = 0.42f, glassGlareAngle = 315, glassDarkEdge = 0.45f) },
+                    "Frosted" to { b: Background -> b.copy(opacity = 0.68f, glassBlur = 0.78f, glassRefraction = 0.48f, glassDispersion = 0.20f, glassGlareAngle = 315, glassDarkEdge = 0.35f) },
+                    "Prism Lens" to { b: Background -> b.copy(opacity = 0.45f, glassBlur = 0.32f, glassRefraction = 0.90f, glassDispersion = 0.85f, glassGlareAngle = 300, glassDarkEdge = 0.50f) },
+                    "Dark Obsidian" to { b: Background -> b.copy(colors = listOf("#151A26", "#0A0D14"), opacity = 0.82f, glassBlur = 0.55f, glassRefraction = 0.60f, glassDispersion = 0.30f, glassGlareAngle = 320, glassDarkEdge = 0.75f) }
+                ).forEach { (presetLabel, applyPreset) ->
+                    AssistChip(
+                        onClick = { onSpecChange(spec.copy(bg = applyPreset(spec.bg))) },
+                        label = { Text(presetLabel, fontSize = 11.sp, maxLines = 1) }
+                    )
+                }
+            }
+            MinimalSlider("Refraction", spec.bg.glassRefraction, 0f..1f) { v ->
+                onSpecChange(spec.copy(bg = spec.bg.copy(glassRefraction = v)))
+            }
+            MinimalSlider("RGB Dispersion", spec.bg.glassDispersion, 0f..1f) { v ->
+                onSpecChange(spec.copy(bg = spec.bg.copy(glassDispersion = v)))
+            }
+            MinimalSlider("Frost Blur", spec.bg.glassBlur, 0f..1f) { v ->
+                onSpecChange(spec.copy(bg = spec.bg.copy(glassBlur = v)))
+            }
+            MinimalSlider("Glare Angle (${spec.bg.glassGlareAngle}°)", spec.bg.glassGlareAngle.toFloat(), 0f..360f) { v ->
+                onSpecChange(spec.copy(bg = spec.bg.copy(glassGlareAngle = v.toInt())))
+            }
+            MinimalSlider("Dark Edge", spec.bg.glassDarkEdge, 0f..1f) { v ->
+                onSpecChange(spec.copy(bg = spec.bg.copy(glassDarkEdge = v)))
+            }
         }
         Text("Shape", fontSize = 12.sp, color = cx.textSecondary)
         Row(Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {

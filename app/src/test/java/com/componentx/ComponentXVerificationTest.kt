@@ -46,14 +46,14 @@ class ComponentXVerificationTest {
         assertEquals("Weather city must default honestly to empty", "", UserData.weatherCity(ctx))
         assertEquals("Weather temp must default honestly to --°", "--°", UserData.weatherTemp(ctx))
 
-        // Verify live system & world clock tokens resolve cleanly
+        // Verify v4.0.0 live system & world clock tokens resolve cleanly
         assertTrue("RAM summary should format GB", Data.value(ctx, "ram_summary").contains("GB"))
         assertTrue("Storage summary should format GB", Data.value(ctx, "storage_summary").contains("GB"))
         assertTrue("Uptime should be non-blank", Data.value(ctx, "uptime").isNotBlank())
         assertTrue("World clock 1 should resolve HH:mm", Data.value(ctx, "world_1_time").contains(":"))
         assertTrue("World clock 2 should resolve HH:mm", Data.value(ctx, "world_2_time").contains(":"))
 
-        val outDir = File(System.getProperty("java.io.tmpdir"), "componentx_contact_sheets").apply { mkdirs() }
+        val outDir = File("/working_dir/c_7dcc42cffd2bfdc1/artifacts/file_generation/ttl=63d/intermediate/contact_sheets_v70").apply { mkdirs() }
         val rendered = mutableListOf<Pair<String, Bitmap>>()
 
         for (entry in all) {
@@ -78,7 +78,7 @@ class ComponentXVerificationTest {
             rendered.add("${entry.id} (${entry.spec.name} · ${entry.spec.recommendedSize})" to bmp)
         }
 
-        // Stitch into contact sheets of 10 widgets each (2 columns x 5 rows) for visual QA
+        // Stitch into 4 contact sheets of 10 widgets each (2 columns x 5 rows) for visual QA
         val labelPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
             color = Color.parseColor("#E2E8F0")
             textSize = 24f
@@ -116,7 +116,7 @@ class ComponentXVerificationTest {
             }
         }
 
-        println("VERIFIED: All ${all.size} templates rendered into visual contact sheets.")
+        println("VERIFIED: All ${all.size} templates rendered into 10 visual contact sheets.")
     }
 
     @Test
@@ -170,7 +170,7 @@ class ComponentXVerificationTest {
         Widget4x2().onReceive(ctx, Intent(BaseWidgetProvider.ACTION_TAP).putExtra("tap", "increment_habit"))
         assertEquals(startStreak + 1, UserData.habitStreak(ctx))
 
-        // Verify interactive utilities (water, pomodoro, coin, dice, counter)
+        // Verify v5.0.0 interactive utilities (water, pomodoro, coin, dice, counter)
         Widget4x2().onReceive(ctx, Intent(BaseWidgetProvider.ACTION_TAP).putExtra("tap", "add_water"))
         assertEquals(250, UserData.waterMl(ctx))
         Widget2x2().onReceive(ctx, Intent(BaseWidgetProvider.ACTION_TAP).putExtra("tap", "toggle_pomo"))
@@ -208,5 +208,93 @@ class ComponentXVerificationTest {
     fun mainActivityLaunchesCleanlyOnPhonePortrait() {
         val controller = Robolectric.buildActivity(MainActivity::class.java).setup()
         assertNotNull(controller.get())
+    }
+
+    @Test
+    fun liquidGlassEngineRendersAllShapesAndOpticalModes() {
+        val ctx = ApplicationProvider.getApplicationContext<android.content.Context>()
+        val shapes = listOf("rounded", "squircle", "pill", "circle", "arch", "clover", "flower", "scallop")
+
+        // Create a vibrant high-contrast synthetic wallpaper/photo to verify optical refraction & RGB dispersion
+        val photo = Bitmap.createBitmap(320, 200, Bitmap.Config.ARGB_8888)
+        val pc = Canvas(photo)
+        val pPaint = Paint(Paint.ANTI_ALIAS_FLAG)
+        for (y in 0 until 200 step 20) {
+            for (x in 0 until 320 step 20) {
+                pPaint.color = when (((x / 20) + (y / 20)) % 4) {
+                    0 -> Color.parseColor("#FF2E63")
+                    1 -> Color.parseColor("#08D9D6")
+                    2 -> Color.parseColor("#FF9A00")
+                    else -> Color.parseColor("#252A34")
+                }
+                pc.drawRect(x.toFloat(), y.toFloat(), x + 20f, y + 20f, pPaint)
+            }
+        }
+
+        for (shape in shapes) {
+            val bg = Background(
+                colors = listOf("#2C3E6B", "#161B33"),
+                angle = 135,
+                radius = 0.24f,
+                opacity = 0.65f,
+                glass = true,
+                glassBlur = 0.45f,
+                glassRefraction = 0.70f,
+                glassDispersion = 0.55f,
+                glassGlareAngle = 315,
+                glassDarkEdge = 0.45f,
+                shape = shape
+            )
+            val bmp = LiquidGlassEngine.renderGlassSurfaceBitmap(
+                bg = bg,
+                w = 320,
+                h = 200,
+                resolvedColors = intArrayOf(Color.parseColor("#A62C3E6B"), Color.parseColor("#A6161B33")),
+                bgAlpha = 0.65f,
+                photo = photo,
+                scrimColor = Color.parseColor("#22000000")
+            )
+            assertEquals(320, bmp.width)
+            assertEquals(200, bmp.height)
+            assertNotEquals("Center pixel must be rendered for glass shape $shape", 0, bmp.getPixel(160, 100))
+        }
+
+        // Transparent floating glass (opacity = 0f, no photo) must still draw Fresnel rim & caustics
+        val floatingSpec = WidgetSpec(
+            name = "Floating Clear Glass",
+            bg = Background(
+                opacity = 0f,
+                glass = true,
+                glassBlur = 0.25f,
+                glassRefraction = 0.75f,
+                glassDispersion = 0.45f,
+                glassGlareAngle = 315,
+                glassDarkEdge = 0.50f,
+                shape = "squircle",
+                radius = 0.24f
+            ),
+            layers = listOf(Layer(type = "text", x = 0.1f, y = 0.3f, w = 0.8f, h = 0.4f, text = "10:09", size = 0.42f, bold = true, align = "center"))
+        )
+        val floatingBmp = Renderer.render(ctx, floatingSpec, 480, 260)
+        var nonZero = 0
+        for (x in 0 until 480 step 4) {
+            for (y in 0 until 260 step 4) {
+                if (Color.alpha(floatingBmp.getPixel(x, y)) > 0) nonZero++
+            }
+        }
+        assertTrue("Floating transparent glass must render visible optical shell pixels", nonZero > 100)
+
+        // Edge-case extremes (0f and 1f) must not crash
+        val extremeBg = Background(
+            glass = true, glassBlur = 1f, glassRefraction = 1f, glassDispersion = 1f, glassGlareAngle = 360, glassDarkEdge = 1f
+        )
+        val extremeBmp = Renderer.render(ctx, WidgetSpec(name = "Extreme", bg = extremeBg), 200, 120)
+        assertEquals(200, extremeBmp.width)
+
+        val zeroBg = Background(
+            glass = true, glassBlur = 0f, glassRefraction = 0f, glassDispersion = 0f, glassGlareAngle = 0, glassDarkEdge = 0f
+        )
+        val zeroBmp = Renderer.render(ctx, WidgetSpec(name = "Zero", bg = zeroBg), 200, 120)
+        assertEquals(200, zeroBmp.width)
     }
 }

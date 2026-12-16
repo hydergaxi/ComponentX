@@ -5,8 +5,8 @@ import kotlinx.serialization.Serializable
 /**
  * Declarative JSON widget specification (pure data — zero code execution).
  * Supports .cxwidget (native ComponentX), .cwidget, .qwidget, and .json formats interchangeably.
- * v3 adds: background opacity, Liquid Glass specular sheen, expressive shapes
- * (rounded | squircle | pill | scallop), dot-matrix progress grids, and sparklines.
+ * v3 adds: background opacity, SDF Optical Liquid Glass (refraction, RGB dispersion, frost blur,
+ * directional Fresnel rim, iOS 27 dark-edge bevel), expressive shapes, dot-matrix grids, and sparklines.
  */
 @Serializable
 data class WidgetSpec(
@@ -30,8 +30,13 @@ data class Background(
     val angle: Int = 315,
     val radius: Float = 0.16f,
     val opacity: Float = 1f,                // 0f = transparent floating widget, 0.55f = frosted glass, 1f = solid
-    val glass: Boolean = false,             // Liquid Glass specular highlight & translucent inner sheen
-    val shape: String = "rounded",          // rounded | squircle | pill | scallop
+    val glass: Boolean = false,             // Enable SDF Optical Liquid Glass engine
+    val glassBlur: Float = 0.45f,           // 0f..1f frosted StackBlur intensity on background/photo
+    val glassRefraction: Float = 0.55f,     // 0f..1f SDF curved-bezel Snell's-law refraction depth
+    val glassDispersion: Float = 0.35f,     // 0f..1f RGB chromatic aberration & prismatic rim dispersion
+    val glassGlareAngle: Int = 315,         // 0..360 directional Fresnel light & caustic angle in degrees
+    val glassDarkEdge: Float = 0.40f,       // 0f..1f iOS 27 dark-edge inner contrast bevel
+    val shape: String = "rounded",          // rounded | squircle | pill | circle | arch | clover | flower | scallop
     val stroke: String = "",
     val strokeWidth: Float = 2f,
     val imageUri: String = "",
